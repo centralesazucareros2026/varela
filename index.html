@@ -87,6 +87,16 @@
       nav{justify-content:flex-start}
       .hero{min-height:65vh;padding:70px 20px}
     }
+  
+    .books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:start}
+    .books-intro{padding:24px;background:var(--blanco);border-top:4px solid var(--dorado)}
+    .books-intro h3{color:var(--azul);font-size:1.55rem;margin-bottom:14px}
+    .books-intro p{margin-bottom:14px}
+    .book-item{text-align:center;min-width:0}
+    .book-item img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;box-shadow:0 5px 15px #0002}
+    .amazon-button{display:block;margin-top:14px;background:#FFD814;border:1px solid #FCD200;border-radius:24px;padding:10px 12px;color:#111;text-decoration:none;font:600 15px Arial,sans-serif;text-align:center}
+    .amazon-button:hover{background:#F7CA00}
+    @media(max-width:650px){.books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.books-intro{grid-column:1/-1}}
   </style>
 </head>
 <body>
@@ -187,18 +197,17 @@
   </section>
 
   <section id="mis-libros">
-    <div class="section-title">
-      <h2>Mis libros sobre Varela</h2>
-      <p>Investigaciones y publicaciones dedicadas a Félix Varela</p>
-    </div>
-    <div class="grid">
-      <article class="card">
-        <h3>Mis libros sobre Félix Varela</h3>
-        <p>
-          En esta sección aparecerán las publicaciones del autor dedicadas
-          a la vida, pensamiento y legado de Félix Varela.
-        </p>
-      </article>
+    <div class="section-title"><h2>Mis libros sobre Varela</h2><p>Investigaciones y publicaciones dedicadas a Félix Varela</p></div>
+    <div class="books-grid">
+      <article class="books-intro"><h3>El Habanero: Frases, análisis y reflexiones</h3><p>Esta colección de Pedroso Publishing recupera el pensamiento de Félix Varela a través de una selección de frases de El Habanero, acompañadas de análisis y reflexiones que facilitan la comprensión de sus ideas y su contexto histórico.</p><p>Una invitación a conocer su visión de Cuba, la libertad, la independencia y el compromiso con la patria.</p><p><strong>Disponibles en Amazon.</strong> Explora los tomos individuales y la edición recopilatoria.</p></article>
+      <article class="book-item"><img src="libros/01_Portada_Tomo_I.webp" alt="El Habanero — Tomo I" loading="lazy" width="720" height="1080"><a class="amazon-button" href="https://www.amazon.com/s?k=Felix+Varela+El+Habanero+Frases+an%C3%A1lisis+y+reflexiones+Tomo+I+Pedroso" target="_blank" rel="noopener noreferrer" aria-label="Buscar Tomo I en Amazon">Comprar en Amazon</a></article>
+      <article class="book-item"><img src="libros/02_Portada_Tomo_II.webp" alt="El Habanero — Tomo II" loading="lazy" width="720" height="1080"><a class="amazon-button" href="https://www.amazon.com/s?k=Felix+Varela+El+Habanero+Frases+an%C3%A1lisis+y+reflexiones+Tomo+II+Pedroso" target="_blank" rel="noopener noreferrer" aria-label="Buscar Tomo II en Amazon">Comprar en Amazon</a></article>
+      <article class="book-item"><img src="libros/03_Portada_Tomo_III.webp" alt="El Habanero — Tomo III" loading="lazy" width="720" height="1080"><a class="amazon-button" href="https://www.amazon.com/s?k=Felix+Varela+El+Habanero+Frases+an%C3%A1lisis+y+reflexiones+Tomo+III+Pedroso" target="_blank" rel="noopener noreferrer" aria-label="Buscar Tomo III en Amazon">Comprar en Amazon</a></article>
+      <article class="book-item"><img src="libros/04_Portada_Tomo_IV.webp" alt="El Habanero — Tomo IV" loading="lazy" width="720" height="1080"><a class="amazon-button" href="https://www.amazon.com/s?k=Felix+Varela+El+Habanero+Frases+an%C3%A1lisis+y+reflexiones+Tomo+IV+Pedroso" target="_blank" rel="noopener noreferrer" aria-label="Buscar Tomo IV en Amazon">Comprar en Amazon</a></article>
+      <article class="book-item"><img src="libros/05_Portada_Tomo_V.webp" alt="El Habanero — Tomo V" loading="lazy" width="720" height="1080"><a class="amazon-button" href="https://www.amazon.com/s?k=Felix+Varela+El+Habanero+Frases+an%C3%A1lisis+y+reflexiones+Tomo+V+Pedroso" target="_blank" rel="noopener noreferrer" aria-label="Buscar Tomo V en Amazon">Comprar en Amazon</a></article>
+      <article class="book-item"><img src="libros/06_Portada_Tomo_VI.webp" alt="El Habanero — Tomo VI" loading="lazy" width="720" height="1080"><a class="amazon-button" href="https://www.amazon.com/s?k=Felix+Varela+El+Habanero+Frases+an%C3%A1lisis+y+reflexiones+Tomo+VI+Pedroso" target="_blank" rel="noopener noreferrer" aria-label="Buscar Tomo VI en Amazon">Comprar en Amazon</a></article>
+      <article class="book-item"><img src="libros/07_Portada_Tomo_VII.webp" alt="El Habanero — Tomo VII" loading="lazy" width="720" height="1080"><a class="amazon-button" href="https://www.amazon.com/s?k=Felix+Varela+El+Habanero+Frases+an%C3%A1lisis+y+reflexiones+Tomo+VII+Pedroso" target="_blank" rel="noopener noreferrer" aria-label="Buscar Tomo VII en Amazon">Comprar en Amazon</a></article>
+      <article class="book-item"><img src="libros/08_Portada_Coleccion_Tomos_I-VIII.webp" alt="El Habanero — Colección tomos I-VIII" loading="lazy" width="720" height="1080"><a class="amazon-button" href="https://www.amazon.com/s?k=Felix+Varela+El+Habanero+Frases+an%C3%A1lisis+y+reflexiones+Colecci%C3%B3n+tomos+I-VIII+Pedroso" target="_blank" rel="noopener noreferrer" aria-label="Buscar Colección tomos I-VIII en Amazon">Comprar en Amazon</a></article>
     </div>
   </section>
 
