@@ -1,0 +1,18 @@
+title: Blog de Félix Varela
+description: Pensamiento, obra y legado de Félix Varela y Morales.
+url: https://blogvarela.cubanosexitosos.com
+baseurl: ""
+lang: es
+timezone: America/New_York
+permalink: /articulos/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude: [README.md, plantillas]
