@@ -1,4 +1,33 @@
-# 21. Conciencia
+---
+layout: default
+title: "Conciencia"
+permalink: /glosario/21-conciencia.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Conciencia
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 4
+
+### Fragmentos documentales
+
+- **Tomo I, n.º 1, p. 151 (PDF 157):** …bres de honor cuando mudan de opinión es por un convencimiento, y presentan las razones que les han obligado a hacerlo; pero jamás niegan su antiguo modo de pensar, porque como su conciencia nada les acusa, y siempre han tenido por objeto el bien de su patria, no creen que deben encubrirse. Estos inspiran confianza y mucho más si la observación que se ha hecho de ello…
+
+- **Tomo I, n.º 2, p. 177 (PDF 183):** …blo racionalmente libre y sólidamente feliz, al paso que me inspira una envidia perdonable, me convence de que no es ficticio el bien que deseo para mi patria. El testimonio de mi conciencia, he aquí un bien inadmisible, de que no podrá privarme toda la saña de mis enemigos ni el poder de los tiranos. Yo he dado un adiós eterno a los restos de una familia desgraciada,…
+
+- **Tomo I, n.º 2, p. 182 (PDF 188):** tra conciencia os lo dice, los sensatos lo conocen, los simples lo sufren, y Dios a quien ofendéis quiera perdonaros. Mas ¿para qué me detengo en reflexiones que en vano persuaden la razón si no…
+
+- **Tomo II, n.º 1, p. 280 (PDF 286):** …da medida racional, todo paso favorable al género humano. Traidores son a la patria, traidores á la humanidad, traidores á las luces, traidores á la justicia, traidores á su misma conciencia los ausiliadores de los déspotas y opresores de los pueblos. ¿Serán traidores todos los pueblos del hemisferio americano desde uno a otro polo, pues que todos han sacudido el yugo…
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,7 +35,7 @@
 
 **Estado:** Localizado en la transcripción; cotejo pendiente.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 - `00037.txt`: …SOBRE LA SUPERSTICI6N 25 si6ndolo de la conciencia, y quedan al fin los hombres reducidos a unos seres mecAnicos en cuanto al buen sentido, pero muy reflexivos e industriosos en cuanto al empleo de lo…
 - `00054.txt`: …no debiendo emplearse la fuerza contra ellos, s6lo quedan doe principios protectores: la opini6n que anima la sociedad y la religi6n que rectifica la conciencia. Los tiranos elogian y entronizan la superstici6n para destruir uno de estos principios, cuya ruina causa la del otro, y se quedan sin barrera alguna…
@@ -19,26 +48,8 @@
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)

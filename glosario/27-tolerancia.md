@@ -1,4 +1,27 @@
-# 27. Tolerancia
+---
+layout: default
+title: "Tolerancia"
+permalink: /glosario/27-tolerancia.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Tolerancia
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 0
+
+### Fragmentos documentales
+
+No se localizaron coincidencias literales. Esto no demuestra ausencia del concepto.
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,7 +29,7 @@
 
 **Estado:** Localizado en la transcripción; cotejo pendiente.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 - `00016.txt`: …totalmnente destruida aquella armonia y santa paz que causan las delicias de la sociedad verdaderamente religiosa. Tienen los hombres que apelar a la tolerancia, que'si bien es una medida de prudencia, tambi~n es un signo de divisi6n y desconsuelo. Sufre, dice el hombre prudente, que otros no piensen como yo,…
 - `00089.txt`: … St3fP9kStICI6N 77 principal y s6lo he hecho estas insinuaciones para deducir de ellas una prueba de mi aserto. iOh! Si hubiera reinado una verdadera tolerancia y no se hubiera atacado la supersticidn de un modo imprudente, hasta ilegar a confundir con ella los dogmas del cristianismo; si los politicos de las…
@@ -19,26 +42,8 @@
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)

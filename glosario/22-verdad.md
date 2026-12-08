@@ -1,4 +1,83 @@
-# 22. Verdad
+---
+layout: default
+title: "Verdad"
+permalink: /glosario/22-verdad.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Verdad
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 30
+
+### Fragmentos documentales
+
+- **Tomo I, n.º 1, p. 150 (PDF 156):** …verdaderamente han sido los más particulares y descarados. La sucesión que ha habido de gobiernos ya absoluto ya constitucional los ha puesto en el caso de darse a conocer, y a la verdad que ha habido hombres bien ridículos. Su convicción ha sido siempre instantánea, en el momento en que ha caído una clase de gobierno se han convencido de sus vicios, y de las perf…
+
+- **Tomo I, n.º 1, p. 159 (PDF 165):** …ades secretas, y éstas son el más firme apoyo del gobierno y el día que sepa que están verdaderamente extinguidas es cuando más debe temer. Parecerá ésta una paradoja, pero es una verdad muy obvia, pues aun cuando no se quiere discurrir sobre su fundamento, bastarían los hechos para demostrarla. En primer lugar las dichosas sociedades secretas entre los españoles …
+
+- **Tomo I, n.º 1, p. 163 (PDF 169):** …mo suele decirse y oponerse a la felicidad del país. Yo repetiré una y mil veces que mientras haya sociedades secretas habrá un odio infernal entre naturales y europeos y que a la verdad el gobierno acaso podrá sacar partido, pero también puede suceder que estalle la revolución en términos muy desastrosos. Debe tenerse muy presente una observación que hará muy dis…
+
+- **Tomo I, n.º 1, p. 165 (PDF 171):** … medita sobre sus intereses tiene momentos desgraciados en que todo se olvida y parece que la sociedad retrograda al estado de barbarie. Ejemplos funestísimos nos han dado de esta verdad las naciones más cultas y no debemos presumir que poseamos más cordura que todas ellas. Los movimientos de un pueblo ilustrado y pacífico son siempre una consecuencia de largos su…
+
+- **Tomo I, n.º 2, p. 175 (PDF 181):** …egalan abundantemente? ¡Ah! Este será el lenguaje con que el interés momentáneo procurará callar la voz imperiosa de la razón que manifiesta su inconstancia. Mas, ¿qué importa? La verdad siempre ha tenido enemigos, y jamás la calumnia ha dejado de atacar a sus defensores. Sin embargo, yo tengo el noble orgullo de persuadirme de que no habrá uno solo tan olvidado d…
+
+- **Tomo I, n.º 2, p. 175 (PDF 181):** …obre ser temerarias tocan en ridículas, no dará paso alguno para conservar lo poco que le queda, y teniendo como siempre ha tenido por sus enemigos a todos los que le han dicho la verdad y le han aconsejado aproveche siquiera los escombros de su arruinado edificio, dará lugar a la destrucción de un pueblo al que no da otra defensa que llamarle siempre fiel (¡malha…
+
+- **Tomo I, n.º 2, p. 186 (PDF 192):** …ven una conducta franca, y todo está concluído, porque el odio no es a las personas sino a la causa que sostienen. Los americanos nacen con el amor a la independencia. He aquí una verdad evidente. Aun los que por intereses personales se envilecen con una baja adulación al poder, en un momento de descuido abren el pecho y se lee: INDEPENDENCIA. ¿Y a qué hombres no …
+
+- **Tomo I, n.º 3, p. 199 (PDF 205):** … que puede suceder. Quiera Dios que todos mis compatriotas vean este asunto como es en sí, y no como querrán presentarlo algunos mal intencionados. No hay que andar con rodeos. La verdad clara y sencilla es que los colombianos, si invaden la isla, no es para conquistarla, sino para dar un auxilio a la genera-
+
+- **Tomo I, n.º 3, p. 210 (PDF 216):** …guir su empresa por las armas, sólo ha podido conseguirla por la intriga cimentada en la ignorancia de una plebe, y en la perversidad de muchos que no pertenecen a ella; pero a la verdad, nada puede ser más inoportuno. Yo estoy muy lejos de opinar que convenga una larga permanencia del ejército francés en España, y creo positivamente que mirado el asunto bajo otra…
+
+- **Tomo I, n.º 3, p. 213 (PDF 219):** …le situación, y se dé prisa, no sólo en acceder a las pretensiones de sus verdaderos enemigos, sino a proponerles ventajas en que acaso ellos mismos no habían pensado; porque a la verdad ¿qué no hará un rey que después de haberse entregado a la venganza y de haberse adquirido el odio de la mayor parte de su nación, se vé amenazado de quedar a discreción de los mis…
+
+- **Tomo I, n.º 3, p. 215 (PDF 221):** …venir a la misma Francia por la conducta de su gobierno respecto a España. Yo no puedo menos de insertar lo que dice el Diario de Comercio de París de 22 de noviembre, porque a la verdad está escrito con toda la franqueza que exige el asunto, aunque se resiente algo de ser pluma francesa, y yo aprovecharé esta ocasión para decir lo que él calla, y que acaso no qui…
+
+- **Tomo I, n.º 3, p. 225 (PDF 231):** …tracto de dichas noticias bastará para convencer a todo el que no quisiere cerrar los ojos. Yo siento que la brevedad del tiempo no me permita extenderme en reflexiones, pero a la verdad que son poco necesarias. Derrotado enteramente el ejército español en el Perú, está libre toda la América. En la capitulación hecha entre los generales entra la entrega del Callac…
+
+- **Tomo I, n.º 3, p. 226 (PDF 232):** …n otro objeto que este asesinato. La noticia es dada por personas de quienes no puede dudarse, y además tiene otros antecedentes que la confirman. ¡Miserables! ¿Creéis destruir la verdad asesinando al que la dice? ¡Ah! Ella es superior a todos los esfuerzos humanos, y un recurso como el que habéis tomado sólo sirve para empeorar vuestra causa. Nada prueba más la s…
+
+- **Tomo I, n.º 3, p. 226 (PDF 232):** …a de razones, francamente, sin ocultar mi nombre y de un modo decoroso. ¿Es el medio de salvar la Patria pagar malvados que quiten la vida al que ha cometido el crimen de decir la verdad, a tiempo en que las cosas pueden tener mejor y más pacífica composición? ¡Ah ingratos! Queréis derramar la sangre del que solo ha trabajado y trabaja por que no se derrame la vue…
+
+- **Tomo I, n.º 4, p. 229 (PDF 235):** …lla isla convienen en que mi pobre Habanero sufre la más cruel persecución. ¡Pero qué cosa tan particular! Persíguese a El Habanero al mismo tiempo que todos confiesan que dice la verdad, y cuando el mismo gobierno da pruebas irrefragables de estar plenamente convencido. Aún los más encarnizados enemigos de la independencia escriben que es inevitable si los colomb…
+
+- **Tomo I, n.º 4, p. 239 (PDF 245):** …deas, confiesan que son exactas, pero no creen que ha sido prudente su manifestación. ¡Que fértil en recursos es el miedo! Confiesen esos señores que no tienen valor para decir la verdad o que las circunstancias en que se hallan no les permite decirla, y no tomen por efugio la inoportunidad de la manifestación. Cuando la patria peligra y la indolencia sensible de …
+
+- **Tomo I, n.º 4, p. 240 (PDF 246):** …a nombre de esta misma patria que no la conduzcan al precipicio, y que por dar pábulo a pasiones momentáneas no se hagan infelices y envuelvan en su desgracia a sus descendientes. Verdad es que sosteniendo la causa de un pueblo, he atacado la de un gobierno. Pero ¿es ésta la imprudencia de que me acusan? Honrosa acusación como sería degradante no merecerla. ¡Conce…
+
+- **Tomo I, n.º 5, p. 245 (PDF 251):** …gobiernos recibe su complemento en la independencia de las necesidades, o cuando éstas pueden satisfacerse, aunque menos cómodamente, sin ocurrir al extranjero. Persuadido de esta verdad el Congreso mexicano ha decretado la prohibición de infinitas manufacturas y producciones extranjeras, y sin duda con más o menos rigor deberá seguir constantemente la misma march…
+
+- **Tomo I, n.º 5, p. 247 (PDF 253):** …que aun el bajo recurso de favorecer indirectamente la reconquista, proporcionando sumas al gobierno español, no tendrá cabida sino en tanto que quieran los ingleses, y éstos a la verdad calculan de otro modo. ¿Qué es, pues, lo que se teme? Nadie lo sabe, pero todos hablan de temores. Poniéndonos en el caso de que por consentimiento de la Inglaterra, hostilizare a…
+
+- **Tomo I, n.º 5, p. 249 (PDF 255):** … fuese, yo contra la mía me conformo a ella.. Yo no veo una necesaria conexión entre admitir los auxilios de una república continental, y unirse a ella en sistema político; y esta verdad es la que desearía se tuviese siempre presente, y la que hasta creo no desconocen los mismos gobiernos que pueden proyectar la invasión. Habiendo, pues, manifestado mi opinión con…
+
+- **Tomo I, n.º 5, p. 253 (PDF 259):** Más de la que quisieran los enemigos de la Independencia, pero no tanta, a la verdad, cuanta deseamos. Debo hablar con la franqueza de que siempre he usado, y desenmascarar a muchos que se han constituído los Heráclitos de la isla de Cuba, al paso que ellos mismos…
+
+- **Tomo I, n.º 6, p. 260 (PDF 266):** …de osado que se lee en la citada real orden. Yo suplico a los que la hubieren leído suspendan su juicio hasta leer igualmente los números de El Habanero sobre que recae, pues a la verdad nada sentiría tanto (porque nada he abominado tanto) como que alguno me tuviese por autor de un libelo famoso, sea cual fuere su objeto. La rebelión a que yo he incitado a los vas…
+
+- **Tomo I, n.º 6, p. 261 (PDF 267):** … de dicha real orden. ¿Y qué daño podría causarles en la Península El Habanero? ¿Hay allá muchos partidarios de la independencia de América, y mucho menos de la isla de Cuba? A la verdad que no he cometido la simpleza de hacer remesas de mi papel a la Península, y no lo hubieran leído si de la Habana no lo hubiesen mandado. Asegúranme que con los primeros números …
+
+- **Tomo I, n.º 6, p. 264 (PDF 270):** …mentarlo. Podrán esperarse de España, como dijo uno de mis impugnadores, condecoraciones y títulos con prestigio y en abundancia; mas esperar otra cosa es mucho alucinarse, y a la verdad que no es muy buena defensa la que proporcionan esas armas. Uno de los principales delirios (porque así debo llamarle) en que han incurrido o afectado incurrir los partidarios del…
+
+- **Tomo I, n.º 6, p. 267 (PDF 273):** …spendiendo las hostilidades, no completase su victoria, sin más razón, sino permítaseme reforzarme para resistir, y aun para atacar. No es otra cosa lo que ha dicho España, y a la verdad con poco disimulo. ¿Puede sostener la Isla? ¿Para qué pide treguas? ¿No puede sostenerla? ¿Para qué las pide? Para hacer una burla a los nuevos gobiernos, si éstos fuesen tan simp…
+
+- **Tomo I, n.º 6, p. 268 (PDF 274):** …s que es imposible efectuar la independencia sin auxilio extranjero, y yo pregunto: ¿qué se ha hecho para conseguirla? ¿sobre qué pruebas descansa la aserción de su imposibilidad? Verdad es que un número de patriotas hizo esfuerzos poco felices para romper unas cadenas que se han remachado; verdad es que prófugos unos, presos otros, y todos desgraciados recuerdan …
+
+- **Tomo I, n.º 6, p. 268 (PDF 274):** …uirla? ¿sobre qué pruebas descansa la aserción de su imposibilidad? Verdad es que un número de patriotas hizo esfuerzos poco felices para romper unas cadenas que se han remachado; verdad es que prófugos unos, presos otros, y todos desgraciados recuerdan constantemente el lamentable, y no sé si me atreva a llamar criminal abandono con que han sido mirados por mucho…
+
+- **Tomo I, n.º 6, p. 269 (PDF 275):** … aseguran la cura; pero sí la creen muy probable, ¿sería o no prudente efectuar la amputación? Yo he querido discurrir según las ideas de los enemigos de la dependencia, pero a la verdad el símil no es conforme a las mías. No hay un peligro tan grande que sólo haga probable el buen éxito de la empresa. Para mí es casi infalible, a menos que de propósito no quieran…
+
+- **Tomo II, n.º 1, p. 278 (PDF 284):** …gún voz pública lo último que falta al complemento de su gloria. Estas noticias no interesan poco á la isla de Cuba. 2 El original dice: future prospects y no proyectos, pues á la verdad esta palabra indica plan, empresa o tentativa, y sería bien impolítico que el presidente de los Estados Unidos empezare por anunciar sus futuras tentativas sobre las islas de Cuba…
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,7 +85,7 @@
 
 **Estado:** Localizado en la transcripción; cotejo pendiente.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 - `00016.txt`: …4 CARTAS A ELPIDIO que el edificio no puede ser consistente y que su ruina debe oprimir a sus autores. La verdad que se oculta, o mejor dicho, no es percibida en algunos momentos, recobra siempre su imperio y el error exasperado destruye cuanto encuentra. De aqu…
 - `00017.txt`: …a en una sola y pura creencia, Ano presentaria la imagen del cielo? Alli, sin duda, no hay mis que una familia, alli no hay divisiones, alli reina la verdad, que siempre es una y pura. IQn6 poderosa seria politica y moralmente esta feliz familia! ICuinto ganaria la sociedad en todos sentidos si se restabl…
@@ -19,26 +98,8 @@
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)

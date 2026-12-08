@@ -1,4 +1,27 @@
-# 26. Educación
+---
+layout: default
+title: "Educación"
+permalink: /glosario/26-educacion.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Educación
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 0
+
+### Fragmentos documentales
+
+No se localizaron coincidencias literales. Esto no demuestra ausencia del concepto.
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,7 +29,7 @@
 
 **Estado:** Localizado en la transcripción; cotejo pendiente.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 - `00105.txt`: …ndo acaso mucho mis dinero que el mejor artista. Ocurre a ellos no s6lo la clase ignorante (que en este pais no es numerosa) sino aun personas de una educaci6n escogida, y que a no verlo no podria creerse que fuesen capaces de tan criminal tontada. Entre otros casos me acuerdo que habri cuatro afios que se m…
 - `00135.txt`: …ento el trabajo de sacar las consecuencias; y estoy seguro que no podrais menos de inferir que si ]a parte religiosa, que es la mias influyente en la educaci6n popular, esti encargada a ministros ignorantes, poco hay que esperar del influjo benefico que ]a religi6n debe tener en el pueblo; antes deben temers…
@@ -17,26 +40,8 @@
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)

@@ -1,4 +1,27 @@
-# 20. Sabiduría
+---
+layout: default
+title: "Sabiduría"
+permalink: /glosario/20-sabiduria.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Sabiduría
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 0
+
+### Fragmentos documentales
+
+No se localizaron coincidencias literales. Esto no demuestra ausencia del concepto.
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,7 +29,7 @@
 
 **Estado:** Localizado en la transcripción; cotejo pendiente.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 - `00013.txt`: …ella, absorto en la contemplaci6n de un orden de cosas mis excelsa. Vefa el t6rmino de la ignorancia y de la miseria en la fuente de la salud y de la sabiduria; vefa rotas las cadenas de las pasiones y el espiritu libre y unido al iinico ser que puede acusar su fe.…
 - `00040.txt`: …arrera como ella, porque ambas estin destituidas del vinculo de la caridad que es el principio de lo recto, decoroso y sabio, pues no hay rectitud ni sabiduria, sino las del cielo; y esta es la mansi6n de la' an caridad.…
@@ -19,26 +42,8 @@
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)

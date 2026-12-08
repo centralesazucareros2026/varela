@@ -1,4 +1,27 @@
-# 10. Ciudadanía
+---
+layout: default
+title: "Ciudadanía"
+permalink: /glosario/10-ciudadania.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Ciudadanía
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 0
+
+### Fragmentos documentales
+
+No se localizaron coincidencias literales. Esto no demuestra ausencia del concepto.
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,31 +29,13 @@
 
 **Estado:** Sin coincidencia exacta en la búsqueda inicial; no implica ausencia del concepto.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)

@@ -1,4 +1,29 @@
-# 18. Impiedad
+---
+layout: default
+title: "Impiedad"
+permalink: /glosario/18-impiedad.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Impiedad
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 2
+
+### Fragmentos documentales
+
+- **Tomo I, n.º 2, p. 181 (PDF 187):** hasta impíos de especulación que por todas partes difundirán la alarma entre las personas virtuosas y sencillas, que no conozcan la trama, y adviertan que la impiedad y el fanatismo son cualidades que afectan a las personas, pero que sirven de instrumento a la política. La mitad de los que se presentan como impíos se presentarían como devotos s…
+
+- **Tomo I, n.º 2, p. 181 (PDF 187):** …o y del altar: quitaos la máscara. Vosotros podreis servir de apoyo al primero, mas la sagrada víctima que se sacrifica en el segundo abomina vuestra hipocresía, y detesta vuestra impiedad. Ya que sois déspotas, no seáis sacrílegos. La fuerza es el apoyo de la tiranía, y la religión no puede servirla de pretexto, sino empezando por experimentar ella misma el mayor d…
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,7 +31,7 @@
 
 **Estado:** Localizado en la transcripción; cotejo pendiente.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 - `00015.txt`: …el orbe de victimas de su crueldad. Apenas puede abrirse una pigina de la historia sin notar sus estragos. Ella ha hecho gemir al saber, gloriarse la impiedad, desmayar la energia, elevarse la impudencia, decaer la religi6n y erigirse la infame hipocresia. Ya sea que se adore una divinidad fingida o que se …
 - `00017.txt`: …diendo de todas las consideraciones religiosas. No s si me atreva a decirte, Elpidio, que la superstici6n hace mis dafio a las naciones, que la misma impiedad y que la herejia. Estos son enemigos bien conocidos y por Io regular parten de frente como…
@@ -19,26 +44,8 @@
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)

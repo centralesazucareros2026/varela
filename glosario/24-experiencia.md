@@ -1,4 +1,41 @@
-# 24. Experiencia
+---
+layout: default
+title: "Experiencia"
+permalink: /glosario/24-experiencia.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Experiencia
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 8
+
+### Fragmentos documentales
+
+- **Tomo I, n.º 1, p. 146 (PDF 152):** …buenos patriotas, tienen la debilidad de arder en el deseo de un empleo, y entran en la sociedad que cree tener más influjo, y sucesivamente las recorren todas (como me consta por experiencia) para ver donde consiguen. He dicho que debe tenerse alguna indulgencia, porque a pesar de que su conducta no es laudable; suelen tener un verdadero amor patrio, y ni por el emple…
+
+- **Tomo I, n.º 1, p. 147 (PDF 153):** …os enmascarados es observar su conducta. Yo jamás he creído en el patriotismo de ningún pícaro. Por más que se diga que la vida pública es una cosa y la privada es otra: prueba la experiencia que estas son teorías, y vanas reflexiones sobre lo que pueden ser los hombres, y no sobre lo que son. Hay sus fenómenos en esta materia, quiero decir, hay uno u otro hombre inmor…
+
+- **Tomo I, n.º 1, p. 151 (PDF 157):** …viles aunque pocos dieron gran ejemplo de estas virtudes en tiempo de la constitución; jamás negaron que sus ideas habían sido y eran contrarias, y que sólo un convencimiento a la experiencia de los bienes que produjese el nuevo sistema podría hacerles variar de ideas. Estos hombres lejos de ser molestados inspiraban cierto respeto y los liberales les miraban con basta…
+
+- **Tomo I, n.º 1, p. 157 (PDF 163):** …ver a la Batalla. El gobierno verdaderamente no ha podido menos de tomar algun partido para contener a los conspiradores, sea cual fuere la importancia de la conspiración, pero la experiencia me autoriza para decir que se ha equivocado en los
+
+- **Tomo I, n.º 1, p. 162 (PDF 168):** …donde por desgracia hay una especie de población tan eterogénea como en la isla de Cuba se necesita una unión mucho mayor que en otros pueblos para cualquier empresa política y la experiencia acaba de demostrarlo... Todo el mundo sabe que los comuneros y los masones del rito de España, eran todos europeos y anti- independientes, y que en contraposición estaban los maso…
+
+- **Tomo I, n.º 2, p. 178 (PDF 184):** …amas. Las pretensiones exorbitantes llevan consigo mismas el carácter de infundadas y efímeras, y aunque halagan a los que las abrigan, jamás les convencen de su perpetuidad, y la experiencia no menos que la razón demuestra que en circunstancias críticas hay muy pocos hombres que se aventuren a perder un bien constante y fácil de conservar, por hacer tentativas para ad…
+
+- **Tomo I, n.º 3, p. 219 (PDF 225):** …mero de los enemigos de un gobierno sanguinario. Pensaron los déspotas que con matar o mejor dicho: asesinar constitucionales, se extinguiría esta que llaman raza perversa: mas la experiencia va demostrándoles que donde se matan diez se forman ciento, y que las más enérgicas contrarrevoluciones siguen siempre a los más numerosos y crueles asesinatos. La severidad acomp…
+
+- **Tomo I, n.º 4, p. 231 (PDF 237):** …gastos del transporte de las tropas, por ser ésta la precisa condición con que se obtuvo la orden de envío. Yo había dicho que era imposible esperar de España auxilio alguno, y la experiencia lo ha demostrado, pues se estuvo esperando más de un año y no vino hasta que no se rascaron la bolsa los que le pedían.
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,7 +43,7 @@
 
 **Estado:** Localizado en la transcripción; cotejo pendiente.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 - `00025.txt`: …r lo regular fueron eclesiisticos, y tal ha sido la causa de precipitarse muchos de ellos en el abismo de la impiedad. Crieme, Elpidio, que hablo por experiencia y para mi este es el mayor de los dafios…
 - `00046.txt`: … luna. De modo que la religi6n tendri siempre tanto influjo en la sociedad, que si se desvirtiia, queda el pueblo sin norma, como ya ha acreditado la experiencia en los diversos ensayos que se han hecho sobre la materia en distintas 6pocas y distintos paises. El pueblo jamis abandona la re. ligi6n, sino para e…
@@ -19,26 +56,8 @@
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)

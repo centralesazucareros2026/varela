@@ -1,4 +1,31 @@
-# 16. Superstición
+---
+layout: default
+title: "Superstición"
+permalink: /glosario/16-supersticion.html
+---
+
+[Volver al glosario](/glosario/) · [Inicio](/)
+
+# Superstición
+
+**Investigación en curso:** fragmentos pendientes de cotejo.
+
+## El Habanero
+**Obra:** El Habanero
+
+**Coincidencias literales:** 4
+
+### Fragmentos documentales
+
+- **Tomo I, n.º 3, p. 203 (PDF 209):** …macías eclesiásticas, debe haber entre ellos rivalidades y disensiones, que sería muy importante saber muy bien. Sin duda, que según dice Ud. en su segundo memorial, “la más ciega superstición reina en medio de la más horrorosa licencia: el pueblo sufre todos los efectos de un yugo religioso, y el clero es bastante poderoso para formar con el una revolución”, pero siemp…
+
+- **Tomo I, n.º 3, p. 205 (PDF 211):** …r las rivalidades y los odios hasta en el santuario; se quiere fomentar el fanatismo y ultrajar la religión, convirtiéndola en instrumento de la política. Se dice que la más ciega superstición reina en medio de la más horrorosa licencia, y sobre estas bases, sí, sobre éstas, porque no puede tener otras, se pretende reedificar el ominoso edificio de la tiranía. No, sacrí…
+
+- **Tomo I, n.º 3, p. 205 (PDF 211):** …as bases, sí, sobre éstas, porque no puede tener otras, se pretende reedificar el ominoso edificio de la tiranía. No, sacrílegos, no conseguiréis vuestros perversos designios; esa superstición y esa licencia que no existen como las suponéis, pero que si de algún modo existen, se deben a vuestra inicua conducta y son resquicios de los males causados por la tiranía; esa s…
+
+### Referencia bibliográfica
+
+Varela, Félix. *El Habanero*. En *Obras*, tomo II, Imagen Contemporánea, 2001, tercera parte.
 
 ## Cartas a Elpidio — tomo II
 
@@ -6,7 +33,7 @@
 
 **Estado:** Localizado en la transcripción; cotejo pendiente.
 
-## Evidencia textual preliminar
+### Evidencia textual preliminar
 
 - `00013.txt`: …SUPERSTICION CARTA PRIMERA NATURALEZA DE LA RELIGION Y DE LA SUPERSTICION. EFECTOS DE ESTA. PARALELO ENTRE AMBAS Dormian todos, Elpidio, y un profundo y majestuos…
 - `00015.txt`: …SOBRE LA SUPERSTICION 3 infinito a que la aplica y ansia por excederse a si mismo y profundizar ain mis la sublime idea de un ser tan perfecto; y he aqui c6mo advierte la …
@@ -19,26 +46,8 @@
 
 Los fragmentos conservan el OCR original; no son citas verificadas contra el facsímil.
 
-## Cita original verificada
+## Definición y análisis
 
-Pendiente de cotejo.
+Pendientes de elaboración.
 
-## Definición contextualizada
-
-Pendiente de análisis.
-
-## Análisis del pensamiento vareliano
-
-Pendiente.
-
-## Aplicación contemporánea
-
-Pendiente.
-
-## Guion de 40 segundos
-
-Pendiente.
-
-## Prompt para Leonardo.ai
-
-Pendiente.
+[Volver al glosario](/glosario/)
