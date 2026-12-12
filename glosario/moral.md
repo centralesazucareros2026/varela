@@ -22,6 +22,13 @@ permalink: /glosario/moral.html
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 130 (PDF p. 142).
 
+> El patriotismo es una virtud cívica
+
+**Fuente:** Félix Varela, *Miscelánea filosófica, parte VI, «Patriotismo»*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 435 (PDF p. 496).
+
+**Contexto:** Distingue la virtud cívica de la mera ostentación patriótica.
+
+
 ---
 
 ## Pasiones
@@ -45,6 +52,13 @@ permalink: /glosario/moral.html
 **Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 52 (PDF p. 27).
 
 **Contexto:** Distingue la intensidad de una pasión de su falta de regulación.
+
+> sólo el desarreglo y no la intensidad de la pasión suele ser obstáculo de nuestros conocimientos.
+
+**Fuente:** Félix Varela, *Miscelánea filosófica, parte II, cap. VII*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 353 (PDF p. 414).
+
+**Contexto:** Distingue la intensidad de una pasión de su desorden como obstáculo intelectual.
+
 
 ---
 

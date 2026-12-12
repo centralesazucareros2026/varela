@@ -90,6 +90,13 @@ permalink: /glosario/filosofia.html
 
 **Contexto:** Critica el uso de autoridades religiosas para resolver cuestiones filosóficas.
 
+> El acaloramiento es un signo muy equívoco
+
+**Fuente:** Félix Varela, *Miscelánea filosófica, parte II, cap. VII*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 353 (PDF p. 414).
+
+**Contexto:** La intensidad emocional no basta para juzgar la rectitud de un razonamiento.
+
+
 ---
 
 ## Ignorancia
@@ -115,6 +122,13 @@ Varela distingue la ignorancia fingida de una pregunta sincera.
 **Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 64 (PDF p. 33).
 
 **Contexto:** Critica el empleo de tecnicismos para disimular la falta de conocimiento.
+
+> El hombre será menos vicioso cuando sea menos ignorante.
+
+**Fuente:** Félix Varela, *Demostración de la influencia de la ideología en la sociedad (1817)*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 88 (PDF p. 149).
+
+**Contexto:** Relaciona la formación intelectual con la conducta moral.
+
 
 ---
 
@@ -163,6 +177,13 @@ Categoría de lectura para relacionar la crítica del error con el examen de las
 **Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 3 (PDF p. 2).
 
 **Contexto:** Presenta el deseo de saber como fundamento de la filosofía.
+
+> el libro maestro de la filosofía es el trato de los sabios
+
+**Fuente:** Félix Varela, *Demostración de la influencia de la ideología en la sociedad (1817)*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 87 (PDF p. 148).
+
+**Contexto:** Destaca el intercambio intelectual como medio de aprendizaje.
+
 
 ---
 

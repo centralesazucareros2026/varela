@@ -58,6 +58,13 @@ permalink: /glosario/religion.html
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 5 (PDF p. 17).
 
+> Hay un fanatismo político, que no es menos funesto que el religioso
+
+**Fuente:** Félix Varela, *Miscelánea filosófica, parte VI, «Patriotismo»*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 435 (PDF p. 496).
+
+**Contexto:** Advierte contra la discordia civil provocada por aspiraciones aparentemente patrióticas.
+
+
 ---
 
 ## Impiedad

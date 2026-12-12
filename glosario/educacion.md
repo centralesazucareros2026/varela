@@ -24,6 +24,13 @@ permalink: /glosario/educacion.html
 
 **Contexto:** El pasaje presenta la cooperación social como consecuencia de la unidad religiosa, según la perspectiva confesional del autor.
 
+> la sociedad le impone otros no menos sagrados, que dirigiéndose al bien común, le pertenecen particularmente según el puesto que ocupa en el sistema social.
+
+**Fuente:** Félix Varela, *Demostración de la influencia de la ideología en la sociedad (1817)*, en *Obras*, vol. I, Imagen Contemporánea, 2001, pp. 86–87 (PDF pp. 147–148).
+
+**Contexto:** Los deberes sociales se orientan al bien colectivo y dependen del lugar que ocupa cada persona.
+
+
 ---
 
 ## Felicidad
@@ -41,6 +48,13 @@ permalink: /glosario/educacion.html
 > Sobre las losas que cubren estos sagrarios de la virtud, resuelven sus imitadores el gran problema de la felicidad y arrojan miradas de compasión sobre los que, fascinados por míseras pasiones, corren tras sombras falaces, y, burlados, se dividen; divididos, se odian, y odiados, se destruyen.
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 5 (PDF p. 17).
+
+> Cultivemos, pues, un ramo del que ha de nacer el frondoso árbol de la felicidad pública.
+
+**Fuente:** Félix Varela, *Demostración de la influencia de la ideología en la sociedad (1817)*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 88 (PDF p. 149).
+
+**Contexto:** Se refiere al cultivo de la ideología, entendida como estudio de las ideas, y su beneficio social.
+
 
 ---
 
@@ -81,6 +95,13 @@ Varela recomienda a la juventud observar la conducta humana para adquirir criter
 **Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 33 (PDF p. 17).
 
 **Contexto:** Critica el aprendizaje puramente memorístico.
+
+> Los que se encargan de la enseñanza pública deben no excusar medios algunos de hacerse capaces de tan arduas funciones.
+
+**Fuente:** Félix Varela, *Demostración de la influencia de la ideología en la sociedad (1817)*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 87 (PDF p. 148).
+
+**Contexto:** La preparación del maestro constituye un deber social.
+
 
 ---
 

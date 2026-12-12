@@ -22,6 +22,13 @@ permalink: /glosario/politica.html
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 130 (PDF p. 142).
 
+> nunca será excusable un amor patrio que conduzca a la injusticia
+
+**Fuente:** Félix Varela, *Miscelánea filosófica, parte VI, «Patriotismo»*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 435 (PDF p. 496).
+
+**Contexto:** El amor al país no justifica vulnerar derechos.
+
+
 ---
 
 ## Despotismo

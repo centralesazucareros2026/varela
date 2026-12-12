@@ -24,6 +24,13 @@ permalink: /glosario/patria.html
 
 **Contexto:** En la crítica de la impiedad social, denuncia el patriotismo convertido en apariencia política.
 
+> Al amor que tiene todo hombre al país en que ha nacido, y al interés que toma en su prosperidad les llamamos patriotismo.
+
+**Fuente:** Félix Varela, *Miscelánea filosófica, parte VI, «Patriotismo»*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 434 (PDF p. 495).
+
+**Contexto:** Define el patriotismo mediante el afecto al país natal y el interés por su prosperidad.
+
+
 ---
 
 ## Patria
@@ -43,6 +50,13 @@ permalink: /glosario/patria.html
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 103 (PDF p. 115).
 
 **Contexto:** Al cerrar el tomo I, Varela expresa su deseo de prosperidad para Cuba.
+
+> Los verdaderos patriotas desean contribuir con sus luces y todos sus recursos al bien de su patria
+
+**Fuente:** Félix Varela, *Miscelánea filosófica, parte VI, «Patriotismo»*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 436 (PDF p. 497).
+
+**Contexto:** El servicio a la patria exige contribuir con conocimientos y recursos, no aspirar a cargos por vanidad.
+
 
 ---
 
