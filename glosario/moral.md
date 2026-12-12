@@ -59,6 +59,12 @@ permalink: /glosario/moral.html
 
 **Contexto:** Distingue la intensidad de una pasión de su desorden como obstáculo intelectual.
 
+> las pasiones protegidas por la fuerza sin contraste, dan lugar al error y al crimen.
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 20 (PDF p. 26).
+
+**Contexto:** Advierte sobre las consecuencias de las pasiones cuando el poder carece de contrapesos.
+
 
 ---
 

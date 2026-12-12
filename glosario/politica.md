@@ -28,6 +28,12 @@ permalink: /glosario/politica.html
 
 **Contexto:** El amor al país no justifica vulnerar derechos.
 
+> Jamás lo que es injusto será justo, porque muchos lo quieran.
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 16 (PDF p. 22).
+
+**Contexto:** La voluntad mayoritaria no convierte una injusticia en un acto legítimo.
+
 
 ---
 
@@ -47,6 +53,13 @@ permalink: /glosario/politica.html
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 139 (PDF p. 151).
 
+> el cúmulo del poder propende al despotismo
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 20 (PDF p. 26).
+
+**Contexto:** Justifica la división de poderes como protección contra la arbitrariedad.
+
+
 ---
 
 ## Igualdad
@@ -56,7 +69,13 @@ permalink: /glosario/politica.html
 
 La igualdad jurídica permite examinar críticamente los privilegios políticos.
 
-*Entrada interpretativa; no se aporta una cita literal en esta selección.*
+
+> lo mismo debe decidirse el derecho de un pobre que el de un rico
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 18 (PDF p. 24).
+
+**Contexto:** La igualdad legal exige juzgar los derechos sin atender a la riqueza.
+
 
 ---
 
@@ -80,6 +99,13 @@ El pasaje citado emplea la esclavitud en sentido político, no como descripción
 
 **Contexto:** Aquí la esclavitud es una metáfora de la subordinación política, no una referencia directa a la trata.
 
+> como si los hombres fueran uno de tantos géneros de comercio.
+
+**Fuente:** Félix Varela, *Proyecto y memoria para la extinción de la esclavitud en la isla de Cuba*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 114 (PDF p. 120).
+
+**Contexto:** Critica la mercantilización de las personas esclavizadas en Cuba.
+
+
 ---
 
 ## Constitución
@@ -102,6 +128,13 @@ Varela examina los cambios de conducta tras la caída del régimen constituciona
 
 **Contexto:** Se refiere a la Constitución española de 1812.
 
+> La soberanía y libertad son los principios de que emana toda constitución
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 11 (PDF p. 17).
+
+**Contexto:** Identifica los fundamentos de la organización constitucional.
+
+
 ---
 
 ## Ciudadanía
@@ -111,7 +144,13 @@ Varela examina los cambios de conducta tras la caída del régimen constituciona
 
 Como categoría de lectura, permite estudiar la responsabilidad pública y la oposición a la indiferencia política.
 
-*Entrada interpretativa; no se aporta una cita literal en esta selección.*
+
+> Cada ciudadano español es parte de la nación, y puede decirse parte de la soberanía
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 13 (PDF p. 19).
+
+**Contexto:** En el marco constitucional español de 1821, distingue la participación ciudadana del ejercicio individual de la soberanía.
+
 
 ---
 

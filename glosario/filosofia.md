@@ -58,6 +58,13 @@ permalink: /glosario/filosofia.html
 
 **Contexto:** Distingue la percepción sensible de la totalidad de la naturaleza.
 
+> de la experiencia y observación exacta sobre la naturaleza y relaciones de España
+
+**Fuente:** Félix Varela, *Discurso de apertura de la clase de Constitución (1820)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 5 (PDF p. 11).
+
+**Contexto:** Presenta la experiencia y la observación como bases del conocimiento constitucional.
+
+
 ---
 
 ## Razón
@@ -95,6 +102,12 @@ permalink: /glosario/filosofia.html
 **Fuente:** Félix Varela, *Miscelánea filosófica, parte II, cap. VII*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 353 (PDF p. 414).
 
 **Contexto:** La intensidad emocional no basta para juzgar la rectitud de un razonamiento.
+
+> tiene por base la razón, y por auxilio el entusiasmo patriótico
+
+**Fuente:** Félix Varela, *Discurso de apertura de la clase de Constitución (1820)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 6 (PDF p. 12).
+
+**Contexto:** Describe el método de enseñanza de la cátedra constitucional.
 
 
 ---

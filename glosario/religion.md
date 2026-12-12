@@ -22,6 +22,13 @@ permalink: /glosario/religion.html
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 108 (PDF p. 120).
 
+> no es un tirano a quien Dios haya puesto para que abuse de su poder infringiendo esta misma virtud.
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 14 (PDF p. 20).
+
+**Contexto:** Niega que la autoridad religiosa legitime el abuso del poder; la virtud aludida es la justicia.
+
+
 ---
 
 ## Superstición

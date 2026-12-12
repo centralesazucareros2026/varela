@@ -55,6 +55,12 @@ permalink: /glosario/educacion.html
 
 **Contexto:** Se refiere al cultivo de la ideología, entendida como estudio de las ideas, y su beneficio social.
 
+> La irresistible voz de la naturaleza clama que la isla de Cuba debe ser feliz.
+
+**Fuente:** Félix Varela, *Proyecto y memoria para la extinción de la esclavitud en la isla de Cuba*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 113 (PDF p. 119).
+
+**Contexto:** Abre su memoria abolicionista vinculando el destino de Cuba con su bienestar.
+
 
 ---
 
@@ -101,6 +107,12 @@ Varela recomienda a la juventud observar la conducta humana para adquirir criter
 **Fuente:** Félix Varela, *Demostración de la influencia de la ideología en la sociedad (1817)*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 87 (PDF p. 148).
 
 **Contexto:** La preparación del maestro constituye un deber social.
+
+> la práctica en la enseñanza me ha hecho conocer lo que desalienta, a todo el que empieza, la carencia de algún texto para dirigirse en el estudio privado
+
+**Fuente:** Félix Varela, *Discurso de apertura de la clase de Constitución (1820)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 6 (PDF p. 12).
+
+**Contexto:** Defiende la disponibilidad de materiales escritos para el aprendizaje autónomo.
 
 
 ---

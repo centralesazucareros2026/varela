@@ -84,6 +84,13 @@ permalink: /glosario/patria.html
 
 **Contexto:** Examina la libertad de la voluntad frente a la coacción externa.
 
+> el hombre tiene derechos imprescriptibles de que no puede privarle la nación
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 16 (PDF p. 22).
+
+**Contexto:** La soberanía colectiva encuentra un límite en los derechos individuales.
+
+
 ---
 
 ## Independencia
@@ -94,6 +101,13 @@ permalink: /glosario/patria.html
 **Fuente:** Félix Varela. *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 186 (página 192 del PDF).
 
 **Contexto:** En el artículo «Amor de los americanos a la independencia», presenta la autonomía como aspiración americana.
+
+> La independencia y libertad nacional son hijas de la libertad individual
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 18 (PDF p. 24).
+
+**Contexto:** Relaciona la autonomía nacional con el respeto de los derechos personales.
+
 
 ---
 
@@ -107,6 +121,13 @@ Varela discute la doctrina que atribuye la soberanía a los reyes en lugar de lo
 > soberanía de los reyes
 
 **Fuente:** Félix Varela, *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 214 (PDF p. 220). Fragmento cotejado con el texto digital.
+
+> toda soberanía está esencialmente en la sociedad
+
+**Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 12 (PDF p. 18).
+
+**Contexto:** La autoridad política tiene su origen en la sociedad, no en la persona del gobernante.
+
 
 ---
 
