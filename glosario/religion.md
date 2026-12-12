@@ -96,6 +96,12 @@ permalink: /glosario/religion.html
 
 **Contexto:** Distingue la prudencia civil de la unidad doctrinal.
 
+> es muy despreciable el hombre que odia a otro porque tiene distintas ideas.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 56 (PDF p. 29).
+
+**Contexto:** Rechaza la hostilidad motivada por diferencias intelectuales.
+
 ---
 
 ## Intolerancia

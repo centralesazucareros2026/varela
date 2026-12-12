@@ -22,6 +22,18 @@ permalink: /glosario/filosofia.html
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 108 (PDF p. 120).
 
+> El verdadero filósofo es aquel que solo busca la verdad, y la abraza luego que la encuentra, sin considerar de quiénes la recibe, y si es conforme a sus intereses o contraria dicha verdad encontrada.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 56 (PDF p. 29).
+
+**Contexto:** La búsqueda de la verdad debe prevalecer sobre intereses personales.
+
+> Solo debe disputarse cuando se espera alguna utilidad; pues no hay cosa más ridícula que un hombre que disputa sobre todo.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 84 (PDF p. 43).
+
+**Contexto:** Sitúa el debate intelectual al servicio de una finalidad útil.
+
 ---
 
 ## Experiencia
@@ -39,6 +51,12 @@ permalink: /glosario/filosofia.html
 > Si la experiencia no probara que hay impíos, no podría la razón probar que puede haberlos.
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 5 (PDF p. 17).
+
+> Los sentidos nos dan a conocer la naturaleza, mas ésta no contiene solamente lo que ellos nos presentan.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 27 (PDF p. 14).
+
+**Contexto:** Distingue la percepción sensible de la totalidad de la naturaleza.
 
 ---
 
@@ -60,6 +78,18 @@ permalink: /glosario/filosofia.html
 
 **Contexto:** Propone comprender las circunstancias de las personas antes de intentar corregirlas.
 
+> los lazos que tienden las pasiones a la razón para aprisionarla
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 55 (PDF p. 28).
+
+**Contexto:** Advierte contra la subordinación de la razón a las pasiones.
+
+> No hay doctrina filosófica que no se quiera defender, o impugnar con autoridades de las sagradas letras.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 67 (PDF p. 34).
+
+**Contexto:** Critica el uso de autoridades religiosas para resolver cuestiones filosóficas.
+
 ---
 
 ## Ignorancia
@@ -80,6 +110,12 @@ Varela distingue la ignorancia fingida de una pregunta sincera.
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 6 (PDF p. 18).
 
+> Yo estoy persuadido que uno de los motivos de conservar las voces técnicas, es el de ocultar la ignorancia.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 64 (PDF p. 33).
+
+**Contexto:** Critica el empleo de tecnicismos para disimular la falta de conocimiento.
+
 ---
 
 ## Sabiduría
@@ -98,6 +134,12 @@ Categoría interpretativa vinculada al examen crítico de las creencias.
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 39 (PDF p. 51).
 
+> La conversación familiar de los verdaderos sabios es la más sencilla, y la más agradable.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 83 (PDF p. 42).
+
+**Contexto:** Vincula la verdadera sabiduría con la sencillez expresiva.
+
 ---
 
 ## Filosofía
@@ -115,6 +157,12 @@ Categoría de lectura para relacionar la crítica del error con el examen de las
 > Puedan los pueblos desechar la impiedad, pueda la filosofía descubrir este monstruo, cuyo aspecto horrible basta para detestarlo.
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 14 (PDF p. 26).
+
+> Todos los hombres tienen un deseo de saber, y una luz natural, que les indica el modo de conseguirlo.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 3 (PDF p. 2).
+
+**Contexto:** Presenta el deseo de saber como fundamento de la filosofía.
 
 ---
 

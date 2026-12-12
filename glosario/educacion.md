@@ -64,6 +64,24 @@ Varela recomienda a la juventud observar la conducta humana para adquirir criter
 
 **Contexto:** Advierte que el temor puede ocultar conductas sin transformar las inclinaciones.
 
+> La práctica de pensar bien es la que forma los grandes pensadores.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 40 (PDF p. 21).
+
+**Contexto:** Defiende el ejercicio del pensamiento como fundamento de la formación.
+
+> la verdadera ciencia es fruto de la meditación, y del buen enlace de las ideas
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 76 (PDF p. 39).
+
+**Contexto:** Distingue la comprensión reflexiva de la mera cantidad de lecturas.
+
+> El hombre que aprende a repetir de memoria las palabras de un autor, no se distingue de un loro, que ha aprendido a relatar un romance.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 33 (PDF p. 17).
+
+**Contexto:** Critica el aprendizaje puramente memorístico.
+
 ---
 
 [Volver al índice](/glosario/)

@@ -40,6 +40,12 @@ permalink: /glosario/moral.html
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 111 (PDF p. 123).
 
+> Se infiere pues, que solo el desarreglo, y no la intensidad de la pasión suele ser obstáculo de nuestros conocimientos.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 52 (PDF p. 27).
+
+**Contexto:** Distingue la intensidad de una pasión de su falta de regulación.
+
 ---
 
 ## Moral
@@ -81,6 +87,12 @@ Varela apela a su conciencia frente a las calumnias.
 > Están por tanto en lucha las leyes con los mandarines y no debiendo emplearse la fuerza contra ellos, sólo quedan dos principios protectores: la opinión que anima la sociedad y la religión que rectifica la conciencia.
 
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 129 (PDF p. 141).
+
+> La misma conciencia nos ha hecho distinguir siempre los pesares y alegrías del alma de los dolores y placeres del cuerpo.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 119 (PDF p. 60).
+
+**Contexto:** Emplea conciencia en el sentido de conocimiento interior de la experiencia.
 
 ---
 

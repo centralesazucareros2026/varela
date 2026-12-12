@@ -64,6 +64,12 @@ permalink: /glosario/patria.html
 
 **Contexto:** Relaciona la libertad política con la justicia y el cumplimiento de las leyes.
 
+> Verdaderamente el hombre puede obligarse a que practique tales o cuales actos contra su voluntad; pero no a que quiera lo que no quiere.
+
+**Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 99 (PDF p. 50).
+
+**Contexto:** Examina la libertad de la voluntad frente a la coacción externa.
+
 ---
 
 ## Independencia
