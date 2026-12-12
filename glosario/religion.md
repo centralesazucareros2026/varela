@@ -28,6 +28,12 @@ permalink: /glosario/religion.html
 
 **Contexto:** Niega que la autoridad religiosa legitime el abuso del poder; la virtud aludida es la justicia.
 
+> En el rezo deben ir las palabras acompañadas con el sentimiento del corazón, y entonces el efecto es infalible.
+
+**Fuente:** Félix Varela, *Distribución del tiempo. Máximas para el trato humano. Prácticas religiosas*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 244 (PDF p. 254).
+
+**Contexto:** Destaca la sinceridad interior frente a la oración mecánica.
+
 
 ---
 

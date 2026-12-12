@@ -30,6 +30,12 @@ permalink: /glosario/educacion.html
 
 **Contexto:** Los deberes sociales se orientan al bien colectivo y dependen del lugar que ocupa cada persona.
 
+> Yo siempre he creído que las circunstancias en que el hombre se halla le imponen un deber de hacerlas valer en cuanto pueda para su propio bien y el de sus semejantes
+
+**Fuente:** Félix Varela, *Carta a José de la Luz y Caballero (23 de agosto de 1839)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 228 (PDF p. 238).
+
+**Contexto:** Relaciona las posibilidades personales con la responsabilidad hacia los demás.
+
 
 ---
 
@@ -113,6 +119,18 @@ Varela recomienda a la juventud observar la conducta humana para adquirir criter
 **Fuente:** Félix Varela, *Discurso de apertura de la clase de Constitución (1820)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 6 (PDF p. 12).
 
 **Contexto:** Defiende la disponibilidad de materiales escritos para el aprendizaje autónomo.
+
+> Confieso que me enseñó más con aquella pregunta que lo que yo le había enseñado en muchas lecciones.
+
+**Fuente:** Félix Varela, *Carta a un discípulo sobre su posición ante la polémica filosófica (22 de octubre de 1840)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 241 (PDF p. 251).
+
+**Contexto:** Recuerda cómo la pregunta de Escobedo sobre la utilidad de una cuestión transformó su práctica docente.
+
+> Costará trabajo entender algunos manuscritos, mas no por eso deben desecharse, sino hacer una junta de sus discípulos para descifrarlos.
+
+**Fuente:** Félix Varela, *Carta a José de la Luz y Caballero (2 de junio de 1835)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 216 (PDF p. 226).
+
+**Contexto:** Defiende la conservación y edición de los manuscritos de José Agustín Caballero como medio de transmitir su legado.
 
 
 ---

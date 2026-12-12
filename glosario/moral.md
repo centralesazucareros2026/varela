@@ -28,6 +28,12 @@ permalink: /glosario/moral.html
 
 **Contexto:** Distingue la virtud cívica de la mera ostentación patriótica.
 
+> Aspirar a la perfección, pero contentarse con la medianía.
+
+**Fuente:** Félix Varela, *Distribución del tiempo. Máximas para el trato humano. Prácticas religiosas*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 243 (PDF p. 253).
+
+**Contexto:** Recomienda una aspiración exigente sin caer en la vanidad.
+
 
 ---
 
@@ -87,6 +93,13 @@ Varela considera la generosidad entre partidos un deber político.
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 17 (PDF p. 29).
 
 **Contexto:** Distingue explícitamente la moral social de la religiosa.
+
+> No debemos, pues, negar nuestras ideas, pero tampoco debemos manifestarlas sin necesidad.
+
+**Fuente:** Félix Varela, *Distribución del tiempo. Máximas para el trato humano. Prácticas religiosas*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 243 (PDF p. 253).
+
+**Contexto:** Distingue la sinceridad de la imprudencia en el trato social.
+
 
 ---
 

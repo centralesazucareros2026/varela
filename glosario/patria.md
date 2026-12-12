@@ -30,6 +30,12 @@ permalink: /glosario/patria.html
 
 **Contexto:** Define el patriotismo mediante el afecto al país natal y el interés por su prosperidad.
 
+> los amo tiernamente, y más que a ellos amo a mi patria
+
+**Fuente:** Félix Varela, *Carta a un discípulo sobre su posición ante la polémica filosófica (22 de octubre de 1840)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 240 (PDF p. 250).
+
+**Contexto:** Subordina sus afectos personales al interés de Cuba en una controversia entre discípulos.
+
 
 ---
 
@@ -56,6 +62,12 @@ permalink: /glosario/patria.html
 **Fuente:** Félix Varela, *Miscelánea filosófica, parte VI, «Patriotismo»*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 436 (PDF p. 497).
 
 **Contexto:** El servicio a la patria exige contribuir con conocimientos y recursos, no aspirar a cargos por vanidad.
+
+> Mi separación de mi patria es inevitable, y en esto convienen mis fieles amigos. Acaso yo he tenido la culpa por haberla querido demasiado, pero he aquí una sola culpa de que no me arrepiento.
+
+**Fuente:** Félix Varela, *Carta a su hermana (30 de diciembre de 1842)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 268 (PDF p. 278).
+
+**Contexto:** Expresa su vínculo con Cuba pese a la imposibilidad de regresar.
 
 
 ---
@@ -127,6 +139,12 @@ Varela discute la doctrina que atribuye la soberanía a los reyes en lugar de lo
 **Fuente:** Félix Varela, *Observaciones sobre la Constitución política de la monarquía española (1821)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 12 (PDF p. 18).
 
 **Contexto:** La autoridad política tiene su origen en la sociedad, no en la persona del gobernante.
+
+> yo reconozco en los pueblos una inmensa superioridad sobre los individuos
+
+**Fuente:** Félix Varela, *Carta a José de la Luz y Caballero (23 de agosto de 1839)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 227 (PDF p. 237).
+
+**Contexto:** Reconoce la autonomía del juicio colectivo frente al prestigio individual; no formula aquí una teoría constitucional.
 
 
 ---

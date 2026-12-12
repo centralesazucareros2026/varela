@@ -34,6 +34,13 @@ permalink: /glosario/filosofia.html
 
 **Contexto:** Sitúa el debate intelectual al servicio de una finalidad útil.
 
+> Una verdad nunca destruye a la otra
+
+**Fuente:** Félix Varela, *Carta de un italiano a un francés sobre las doctrinas de M. Lamennais*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 267 (PDF p. 277).
+
+**Contexto:** En su crítica a Lamennais sostiene la compatibilidad de distintas fuentes del conocimiento.
+
+
 ---
 
 ## Experiencia
@@ -63,6 +70,12 @@ permalink: /glosario/filosofia.html
 **Fuente:** Félix Varela, *Discurso de apertura de la clase de Constitución (1820)*, en *Obras*, vol. II, Imagen Contemporánea, 2001, p. 5 (PDF p. 11).
 
 **Contexto:** Presenta la experiencia y la observación como bases del conocimiento constitucional.
+
+> es el resultado de una continua rectificación del espíritu por experiencia propia, y por las indicaciones de los otros, que al fin viene a producir un hábito de acertar.
+
+**Fuente:** Félix Varela, *Carta a un discípulo sobre su posición ante la polémica filosófica (22 de octubre de 1840)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 235 (PDF p. 245).
+
+**Contexto:** Describe la formación de la lógica práctica mediante corrección y experiencia.
 
 
 ---
@@ -196,6 +209,12 @@ Categoría de lectura para relacionar la crítica del error con el examen de las
 **Fuente:** Félix Varela, *Demostración de la influencia de la ideología en la sociedad (1817)*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 87 (PDF p. 148).
 
 **Contexto:** Destaca el intercambio intelectual como medio de aprendizaje.
+
+> la autoridad filosófica sólo tiene por objeto certificar lo que han escrito los filósofos, mas no obligarnos a admitir sus doctrinas
+
+**Fuente:** Félix Varela, *Carta a un discípulo sobre su posición ante la polémica filosófica (22 de octubre de 1840)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 240 (PDF p. 250).
+
+**Contexto:** Distingue el testimonio histórico de la aceptación obligatoria de doctrinas.
 
 
 ---
