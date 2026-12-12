@@ -15,6 +15,13 @@ permalink: /glosario/moral.html
 
 **Contexto:** Exhorta a los hombres honrados a participar activamente en la vida pública.
 
+
+### Documentación complementaria
+
+> Yo deseo dar a los gobiernos su verdadero apoyo, que es el amor del pueblo, la justicia de sus leyes y la virtud de los gobernantes.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 130 (PDF p. 142).
+
 ---
 
 ## Pasiones
@@ -25,6 +32,13 @@ permalink: /glosario/moral.html
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 9 (página 21 del PDF).
 
 **Contexto:** Critica la sustitución de principios constantes por impulsos desordenados.
+
+
+### Documentación complementaria
+
+> Se ha querido sustituir un principio variable a otro constante, uno dudoso a otro cierto; y en vez de destruir el imperio de las pasiones desordenadas, se ha procurado entronizarlas; halagándolas de todos modos, como si no hubieran dado pruebas bastante de su tiránica insuficiencia.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 111 (PDF p. 123).
 
 ---
 
@@ -39,6 +53,15 @@ Varela considera la generosidad entre partidos un deber político.
 
 **Fuente:** Félix Varela, *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 176 (PDF p. 182). Fragmento cotejado con el texto digital.
 
+
+### Documentación complementaria
+
+> Distinguiendo, pues, la moral social y la religiosa diremos que ésta no es legítima y perfecta sino cuando proviene de la única y verdadera religión; mas aquélla puede ser perfecta aunque tenga por origen una falsa religión.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 17 (PDF p. 29).
+
+**Contexto:** Distingue explícitamente la moral social de la religiosa.
+
 ---
 
 ## Conciencia
@@ -51,6 +74,13 @@ Varela apela a su conciencia frente a las calumnias.
 > El testimonio de mi conciencia
 
 **Fuente:** Félix Varela, *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 177 (PDF p. 183). Fragmento cotejado con el texto digital.
+
+
+### Documentación complementaria
+
+> Están por tanto en lucha las leyes con los mandarines y no debiendo emplearse la fuerza contra ellos, sólo quedan dos principios protectores: la opinión que anima la sociedad y la religión que rectifica la conciencia.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 129 (PDF p. 141).
 
 ---
 

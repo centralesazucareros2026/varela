@@ -15,6 +15,15 @@ permalink: /glosario/educacion.html
 
 **Contexto:** Relaciona el bienestar colectivo con la confianza y la concordia social.
 
+
+### Documentación complementaria
+
+> Cesaría el disimulo, restablecida la confianza, y los hombres se ocuparían del bien común y recíproco, como miembros de una misma familia.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 109 (PDF p. 121).
+
+**Contexto:** El pasaje presenta la cooperación social como consecuencia de la unidad religiosa, según la perspectiva confesional del autor.
+
 ---
 
 ## Felicidad
@@ -25,6 +34,13 @@ permalink: /glosario/educacion.html
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 8 (página 20 del PDF).
 
 **Contexto:** Vincula la religión verdadera con el bienestar de la sociedad.
+
+
+### Documentación complementaria
+
+> Sobre las losas que cubren estos sagrarios de la virtud, resuelven sus imitadores el gran problema de la felicidad y arrojan miradas de compasión sobre los que, fascinados por míseras pasiones, corren tras sombras falaces, y, burlados, se dividen; divididos, se odian, y odiados, se destruyen.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 5 (PDF p. 17).
 
 ---
 
@@ -38,6 +54,15 @@ Varela recomienda a la juventud observar la conducta humana para adquirir criter
 > Esta es la que yo recomiendo a la juventud para quien principalmente escribo.
 
 **Fuente:** Félix Varela, *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 148 (PDF p. 154). Fragmento cotejado con el texto digital.
+
+
+### Documentación complementaria
+
+> Suelen muchos encargados de la educación equivocarse en este punto, creyendo haber conseguido gran victoria sobre las inclinaciones de los jóvenes, cuando por temor no las manifiestan, que es decir, cuando han adquirido suficiente malicia para defenderse con tino y táctica premeditada.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 63 (PDF p. 75).
+
+**Contexto:** Advierte que el temor puede ocultar conductas sin transformar las inclinaciones.
 
 ---
 

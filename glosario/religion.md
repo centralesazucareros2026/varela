@@ -15,6 +15,13 @@ permalink: /glosario/religion.html
 
 **Contexto:** La primera alude a la religión verdadera, contrapuesta a las representaciones humanas de ella.
 
+
+### Documentación complementaria
+
+> Tenemos, pues, que el conocimiento que forma el hombre de su Creador, debe ser exacto, para que lo sea su religión y no quede reducida a una farsa.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 108 (PDF p. 120).
+
 ---
 
 ## Superstición
@@ -25,6 +32,13 @@ permalink: /glosario/religion.html
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 11 (página 23 del PDF).
 
 **Contexto:** La metáfora expresa la resistencia a abandonar creencias erróneas.
+
+
+### Documentación complementaria
+
+> Podrá haber mucho contra la ridícula superstición, pero esto prueba que el estudio de estas ciencias, lejos de formar incrédulos, rectifica los creyentes.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 48 (PDF p. 60).
 
 ---
 
@@ -37,6 +51,13 @@ permalink: /glosario/religion.html
 
 **Contexto:** Advierte contra la instrumentalización política de las disputas religiosas.
 
+
+### Documentación complementaria
+
+> Vense la insensible impiedad, la sombría superstición, el cruel fanatismo, que por diversos caminos van a un mismo fin, que es la destrucción del género humano.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 5 (PDF p. 17).
+
 ---
 
 ## Impiedad
@@ -48,6 +69,13 @@ permalink: /glosario/religion.html
 
 **Contexto:** Distingue la incredulidad manifiesta de la superstición que se considera religiosa.
 
+
+### Documentación complementaria
+
+> Entremos en la consideración del terrible estado del espíritu humano, en los tres casos que acabamos de exponer, y veremos que la impiedad es más una corrupción que una ignorancia.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 6 (PDF p. 18).
+
 ---
 
 ## Tolerancia
@@ -58,6 +86,15 @@ permalink: /glosario/religion.html
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 4 (página 16 del PDF).
 
 **Contexto:** En este pasaje la tolerancia es una respuesta prudencial a la diversidad religiosa, no una celebración de la división doctrinal.
+
+
+### Documentación complementaria
+
+> Tienen los hombres que apelar a la tolerancia, que si bien es una medida de prudencia, también es un signo de división y desconsuelo.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 109 (PDF p. 121).
+
+**Contexto:** Distingue la prudencia civil de la unidad doctrinal.
 
 ---
 
@@ -71,6 +108,15 @@ Varela denuncia la exclusión política practicada por grupos que monopolizan el
 > una intolerancia política, aun más cruel que la religiosa
 
 **Fuente:** Félix Varela, *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 161 (PDF p. 167). Fragmento cotejado con el texto digital.
+
+
+### Documentación complementaria
+
+> Digamos, pues, que Voltaire defiende abiertamente la intolerancia civil, dejando sólo una libertad intelectual.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 209 (PDF p. 221).
+
+**Contexto:** En el apéndice, Varela critica la posición que atribuye a Voltaire.
 
 ---
 

@@ -1,0 +1,1 @@
+Copiar glosario/ y _layouts/glosario.html al repositorio. Se conservan las 30 URL anteriores mediante redirecciones. El cotejo visual integral de las citas anteriores sigue pendiente; las nuevas citas de El Habanero se comprobaron contra su texto digital. Cuatro entradas interpretativas no contienen cita literal.

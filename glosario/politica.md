@@ -15,6 +15,13 @@ permalink: /glosario/politica.html
 
 **Contexto:** Rechaza la legitimación religiosa de la opresión política.
 
+
+### Documentación complementaria
+
+> Yo deseo dar a los gobiernos su verdadero apoyo, que es el amor del pueblo, la justicia de sus leyes y la virtud de los gobernantes.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 130 (PDF p. 142).
+
 ---
 
 ## Despotismo
@@ -25,6 +32,13 @@ permalink: /glosario/politica.html
 **Fuente:** Félix Varela. *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 205 (página 211 del PDF).
 
 **Contexto:** Contrapone el fundamento moral de la libertad al interés económico y la ambición del poder.
+
+
+### Documentación complementaria
+
+> Fórmase entonces de la superstición un fantasma, que atemorizando ya a unos, ya a otros, franquea el paso al gobierno para continuar en la carrera del despotismo, dando a veces palos de ciego.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 139 (PDF p. 151).
 
 ---
 
@@ -50,6 +64,15 @@ El pasaje citado emplea la esclavitud en sentido político, no como descripción
 
 **Fuente:** Félix Varela, *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 191 (PDF p. 197). Fragmento cotejado con el texto digital.
 
+
+### Documentación complementaria
+
+> Una brillante esclavitud, una miseria disfrazada y una ignorancia ilustre son los medios más a propósito para alucinar a los incautos y producir esclavos míseros e ignorantes, propios súbditos del infernal despotismo.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 23 (PDF p. 35).
+
+**Contexto:** Aquí la esclavitud es una metáfora de la subordinación política, no una referencia directa a la trata.
+
 ---
 
 ## Constitución
@@ -62,6 +85,15 @@ Varela examina los cambios de conducta tras la caída del régimen constituciona
 > En la caída de la Constitución española
 
 **Fuente:** Félix Varela, *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 149 (PDF p. 155). Fragmento cotejado con el texto digital.
+
+
+### Documentación complementaria
+
+> La Constitución del año doce protegía abiertamente la religión católica y en todo aquel pequeño pero memorable código no hay una sola palabra que siquiera asome la más ligera irreligiosidad.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 149 (PDF p. 161).
+
+**Contexto:** Se refiere a la Constitución española de 1812.
 
 ---
 

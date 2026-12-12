@@ -15,6 +15,15 @@ permalink: /glosario/patria.html
 
 **Contexto:** Varela vincula la credibilidad del patriotismo con la conducta personal, no con las declaraciones públicas.
 
+
+### Documentación complementaria
+
+> El honor viene a ser un nombre vano, el patriotismo una máscara política, la virtud una quimera y la confianza una necesidad.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 15 (PDF p. 27).
+
+**Contexto:** En la crítica de la impiedad social, denuncia el patriotismo convertido en apariencia política.
+
 ---
 
 ## Patria
@@ -26,6 +35,15 @@ permalink: /glosario/patria.html
 
 **Contexto:** La crítica se dirige a la falta de participación en los asuntos públicos de Cuba.
 
+
+### Documentación complementaria
+
+> un voto fervoroso por la prosperidad de mi patria.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo I: Impiedad (1835), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 103 (PDF p. 115).
+
+**Contexto:** Al cerrar el tomo I, Varela expresa su deseo de prosperidad para Cuba.
+
 ---
 
 ## Libertad
@@ -36,6 +54,15 @@ permalink: /glosario/patria.html
 **Fuente:** Félix Varela. *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 181 (página 187 del PDF).
 
 **Contexto:** Defiende la compatibilidad entre libertad y religión desde su perspectiva cristiana.
+
+
+### Documentación complementaria
+
+> Un pueblo semejante tiende necesariamente a la libertad, que siempre existe cuando se observan las leyes y éstas son justas, sea cual fuere su organización política, y los tiranos quedan burlados en sus miras infames.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 127 (PDF p. 139).
+
+**Contexto:** Relaciona la libertad política con la justicia y el cumplimiento de las leyes.
 
 ---
 
