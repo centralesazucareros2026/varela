@@ -9,6 +9,8 @@ permalink: /glosario/religion.html
 ## Religión
 {: #religion }
 
+**Definición editorial:** Creencias y prácticas relativas a lo divino; en Varela, vinculadas a la conducta moral.
+
 > El carácter divino de la primera, indica unidad, consecuencia, sublimidad, justicia y constancia;
 
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 7 (página 19 del PDF).
@@ -40,6 +42,8 @@ permalink: /glosario/religion.html
 ## Superstición
 {: #supersticion }
 
+**Definición editorial:** Creencia o práctica que deforma la religión mediante errores y temores infundados.
+
 > Es la superstición una suave enfermedad, que llega a ser amada por el mismo paciente, y así es que su cura presenta muchas dificultades que vencer.
 
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 11 (página 23 del PDF).
@@ -57,6 +61,8 @@ permalink: /glosario/religion.html
 
 ## Fanatismo
 {: #fanatismo }
+
+**Definición editorial:** Adhesión extrema a creencias que puede justificar la hostilidad y la persecución.
 
 > la impiedad y el fanatismo son cualidades que afectan a las personas, pero que sirven de instrumento a la política.
 
@@ -83,6 +89,8 @@ permalink: /glosario/religion.html
 ## Impiedad
 {: #impiedad }
 
+**Definición editorial:** En el pensamiento religioso de Varela, rechazo o desprecio de la religión y sus deberes.
+
 > El impío nunca niega su impiedad, antes blasona de ella; mas el supersticioso niega serlo, detesta la impiedad y se enfurece contra los que le acusan de ella.
 
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 11 (página 23 del PDF).
@@ -101,20 +109,19 @@ permalink: /glosario/religion.html
 ## Tolerancia
 {: #tolerancia }
 
+**Definición editorial:** Actitud prudente de respeto hacia quienes sostienen creencias u opiniones diferentes.
+
 > Tienen los hombres que apelar a la tolerancia, que si bien es una medida de prudencia, también es un signo de división y desconsuelo.
 
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 4 (página 16 del PDF).
+
+**Referencia paralela:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 109 (PDF p. 121).
 
 **Contexto:** En este pasaje la tolerancia es una respuesta prudencial a la diversidad religiosa, no una celebración de la división doctrinal.
 
 
 ### Documentación complementaria
 
-> Tienen los hombres que apelar a la tolerancia, que si bien es una medida de prudencia, también es un signo de división y desconsuelo.
-
-**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 109 (PDF p. 121).
-
-**Contexto:** Distingue la prudencia civil de la unidad doctrinal.
 
 > es muy despreciable el hombre que odia a otro porque tiene distintas ideas.
 

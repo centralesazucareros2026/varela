@@ -9,18 +9,19 @@ permalink: /glosario/filosofia.html
 ## Verdad
 {: #verdad }
 
+**Definición editorial:** Conformidad del conocimiento con aquello que se busca conocer.
+
 > La verdad que se oculta, o mejor dicho, no es percibida en algunos momentos, recobra siempre su imperio y el error exasperado destruye cuanto encuentra.
 
 **Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 4 (página 16 del PDF).
+
+**Referencia paralela:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 108 (PDF p. 120).
 
 **Contexto:** Contrasta la persistencia de la verdad con los efectos destructivos del error.
 
 
 ### Documentación complementaria
 
-> La verdad que se oculta, o mejor dicho, no es percibida en algunos momentos, recobra siempre su imperio y el error exasperado destruye cuanto encuentra.
-
-**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 108 (PDF p. 120).
 
 > El verdadero filósofo es aquel que solo busca la verdad, y la abraza luego que la encuentra, sin considerar de quiénes la recibe, y si es conforme a sus intereses o contraria dicha verdad encontrada.
 
@@ -45,6 +46,8 @@ permalink: /glosario/filosofia.html
 
 ## Experiencia
 {: #experiencia }
+
+**Definición editorial:** Conocimiento adquirido mediante la observación y la práctica.
 
 > prueba la experiencia que estas son teorías, y vanas reflexiones sobre lo que pueden ser los hombres, y no sobre lo que son.
 
@@ -82,6 +85,8 @@ permalink: /glosario/filosofia.html
 
 ## Razón
 {: #razon }
+
+**Definición editorial:** Facultad de examinar, relacionar y juzgar ideas.
 
 > Mas el supersticioso ninguna razón alega, si ya no es que se tiene por tal su capricho o una serie de disparates, que él mismo no examina, por no verse en la necesidad de rechazarlos.
 

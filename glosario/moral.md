@@ -9,6 +9,8 @@ permalink: /glosario/moral.html
 ## Virtud
 {: #virtud }
 
+**Definición editorial:** Disposición a actuar conforme al bien y a los deberes morales.
+
 > El crimen no es osado sino mientras la virtud se muestra débil
 
 **Fuente:** Félix Varela. *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 174 (página 180 del PDF).
@@ -40,18 +42,19 @@ permalink: /glosario/moral.html
 ## Pasiones
 {: #pasiones }
 
-> y en vez de destruir el imperio de las pasiones desordenadas, se ha procurado entronizarlas;
+**Definición editorial:** Impulsos afectivos que pueden favorecer o dificultar el juicio según su regulación.
 
-**Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 9 (página 21 del PDF).
+> Se ha querido sustituir un principio variable a otro constante, uno dudoso a otro cierto; y en vez de destruir el imperio de las pasiones desordenadas, se ha procurado entronizarlas; halagándolas de todos modos, como si no hubieran dado pruebas bastante de su tiránica insuficiencia.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 111 (PDF p. 123).
+
+**Referencia paralela:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 9 (página 21 del PDF).
 
 **Contexto:** Critica la sustitución de principios constantes por impulsos desordenados.
 
 
 ### Documentación complementaria
 
-> Se ha querido sustituir un principio variable a otro constante, uno dudoso a otro cierto; y en vez de destruir el imperio de las pasiones desordenadas, se ha procurado entronizarlas; halagándolas de todos modos, como si no hubieran dado pruebas bastante de su tiránica insuficiencia.
-
-**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 111 (PDF p. 123).
 
 > Se infiere pues, que solo el desarreglo, y no la intensidad de la pasión suele ser obstáculo de nuestros conocimientos.
 

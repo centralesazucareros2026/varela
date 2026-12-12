@@ -9,6 +9,8 @@ permalink: /glosario/patria.html
 ## Patriotismo
 {: #patriotismo }
 
+**Definición editorial:** Amor a la patria expresado en acciones orientadas a su prosperidad.
+
 > Yo jamás he creído en el patriotismo de ningún pícaro.
 
 **Fuente:** Félix Varela. *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 147 (página 153 del PDF).
@@ -41,6 +43,8 @@ permalink: /glosario/patria.html
 
 ## Patria
 {: #patria }
+
+**Definición editorial:** Comunidad de pertenencia histórica y afectiva cuyo bienestar exige compromiso.
 
 > Hasta ahora el pecado político casi universal en aquella isla, ha sido el de la indiferencia:
 
@@ -75,6 +79,8 @@ permalink: /glosario/patria.html
 ## Libertad
 {: #libertad }
 
+**Definición editorial:** Facultad de actuar y decidir sin coacción injusta, dentro de un orden justo.
+
 > La libertad y la religión tienen un mismo origen, y jamás se contrarían porque no puede haber contrariedad en su autor.
 
 **Fuente:** Félix Varela. *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 181 (página 187 del PDF).
@@ -107,6 +113,8 @@ permalink: /glosario/patria.html
 
 ## Independencia
 {: #independencia }
+
+**Definición editorial:** Capacidad de un pueblo de gobernarse sin subordinación política externa.
 
 > Los americanos nacen con el amor a la independencia.
 

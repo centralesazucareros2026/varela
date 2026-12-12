@@ -9,20 +9,19 @@ permalink: /glosario/educacion.html
 ## Bien común
 {: #bien-comun }
 
-> los hombres se ocuparían del bien común y recíproco, como miembros de una misma familia.
+**Definición editorial:** Bienestar colectivo al que contribuyen los deberes y acciones individuales.
 
-**Fuente:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 5 (página 17 del PDF).
+> Cesaría el disimulo, restablecida la confianza, y los hombres se ocuparían del bien común y recíproco, como miembros de una misma familia.
+
+**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 109 (PDF p. 121).
+
+**Referencia paralela:** Félix Varela. *Cartas a Elpidio*, tomo II: Superstición, carta primera, Editorial de la Universidad de La Habana, 1945, p. 5 (página 17 del PDF).
 
 **Contexto:** Relaciona el bienestar colectivo con la confianza y la concordia social.
 
 
 ### Documentación complementaria
 
-> Cesaría el disimulo, restablecida la confianza, y los hombres se ocuparían del bien común y recíproco, como miembros de una misma familia.
-
-**Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 109 (PDF p. 121).
-
-**Contexto:** El pasaje presenta la cooperación social como consecuencia de la unidad religiosa, según la perspectiva confesional del autor.
 
 > la sociedad le impone otros no menos sagrados, que dirigiéndose al bien común, le pertenecen particularmente según el puesto que ocupa en el sistema social.
 
@@ -41,6 +40,8 @@ permalink: /glosario/educacion.html
 
 ## Felicidad
 {: #felicidad }
+
+**Definición editorial:** Bienestar individual y social, relacionado por Varela con la virtud y la concordia.
 
 > ¡Qué noble y elevada se me presentaba esta santa religión, que dando signos evidentes de su divino origen, los daba también de la felicidad social, que debe producir sobre la tierra!
 

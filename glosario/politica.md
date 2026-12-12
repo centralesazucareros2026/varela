@@ -9,6 +9,8 @@ permalink: /glosario/politica.html
 ## Justicia
 {: #justicia }
 
+**Definición editorial:** Principio que exige respetar los derechos y rechazar la opresión.
+
 > La opresión de un pueblo no se distingue de la injusticia, y la injusticia no puede ser obra de Dios.
 
 **Fuente:** Félix Varela. *El Habanero*, en *Obras*, tomo II, Imagen Contemporánea, 2001, p. 181 (página 187 del PDF).
@@ -39,6 +41,8 @@ permalink: /glosario/politica.html
 
 ## Despotismo
 {: #despotismo }
+
+**Definición editorial:** Ejercicio arbitrario del poder sin límites efectivos.
 
 > Veréis, sí, la religión de Jesucristo sustituída a la vuestra, que es la de las pesetas; veréis la libertad cimentada en la religión, así como vuestro despotismo lo está en la ambición y la soberbia.
 
