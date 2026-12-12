@@ -36,6 +36,18 @@ permalink: /glosario/religion.html
 
 **Contexto:** Destaca la sinceridad interior frente a la oración mecánica.
 
+> El patriotismo y la religión; objetos respetables, que profanados, sirven de velo para encubrir las intenciones más bajas y aún los crímenes más vergonzosos
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 2.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Otra de las máscaras que mejor encubren a los pícaros es la religión
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 12.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
 
 ---
 
@@ -150,6 +162,8 @@ Varela denuncia la exclusión política practicada por grupos que monopolizan el
 **Fuente:** Félix Varela, *Cartas a Elpidio*, tomo II: Superstición (1838), en *Obras*, vol. III, Imagen Contemporánea, 2018, p. 209 (PDF p. 221).
 
 **Contexto:** En el apéndice, Varela critica la posición que atribuye a Voltaire.
+
+---
 
 ---
 

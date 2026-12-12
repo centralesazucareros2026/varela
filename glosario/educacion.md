@@ -136,4 +136,14 @@ Varela recomienda a la juventud observar la conducta humana para adquirir criter
 
 ---
 
+
+
+> En los primeros años de la vida del hombre, cuando aún no ha adquirido el hábito de fingir, ni los dobleces de la sociedad, y tiene el vigor de la naturaleza, parte siempre por derecho, y se arroja abiertamente hacia el crimen o hacia la virtud
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 21.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+---
+
 [Volver al índice](/glosario/)

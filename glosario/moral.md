@@ -36,6 +36,18 @@ permalink: /glosario/moral.html
 
 **Contexto:** Recomienda una aspiración exigente sin caer en la vanidad.
 
+> Nada hay más respetable que la firmeza de carácter entre los hombres, y la ingenuidad
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 16.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Los hombres que en público carecen de virtudes y talento, sin duda no adquieren estos dones porque se junten en privado, antes al contrario dan rienda con menos temor a sus pasiones
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 22.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
 
 ---
 
@@ -74,6 +86,12 @@ permalink: /glosario/moral.html
 
 **Contexto:** Advierte sobre las consecuencias de las pasiones cuando el poder carece de contrapesos.
 
+> Desde el momento en que cada uno de los partidos se figura que su contrario trabaja en secreto para destruirlo, se exaltan las pasiones, calla la razón, y solo se atiende a buscar medios de venganza
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 27.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
 
 ---
 
@@ -103,6 +121,42 @@ Varela considera la generosidad entre partidos un deber político.
 
 **Contexto:** Distingue la sinceridad de la imprudencia en el trato social.
 
+> Es tan frecuente entre los hombres encubrir cada uno sus verdaderas intenciones y carácter
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 1.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Nadie afecta más fidelidad, ni habla más contra los robos que los ladrones
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 4.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Un ambicioso es más sufrible que un infame hipócrita político
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 5.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Es desgraciada toda sociedad grande o pequeña donde tienen influjo y aprecio hombres inmorales
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 9.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> El honor exige que los hombres no se degraden y se pongan en ridículo, ostentando diversos sentimientos, y diverso plan de ideas según el viento que sopla
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 13.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> El desprecio sigue siempre a los cambia colores
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 17.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
 
 ---
 
@@ -129,6 +183,8 @@ Varela apela a su conciencia frente a las calumnias.
 **Fuente:** Félix Varela, *Lecciones de filosofía*, tomo I, 2.ª ed., Filadelfia, Stavely y Bringhurst, 1824, p. 119 (PDF p. 60).
 
 **Contexto:** Emplea conciencia en el sentido de conocimiento interior de la experiencia.
+
+---
 
 ---
 

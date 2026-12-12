@@ -63,6 +63,18 @@ permalink: /glosario/politica.html
 
 **Contexto:** Justifica la división de poderes como protección contra la arbitrariedad.
 
+> Una conspiración sorprendida, es un ejército dispersado que solo necesita reunirse y aumentarse para volver a la batalla
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 20.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Los movimientos de un pueblo ilustrado y pacífico son siempre una consecuencia de largos sufrimientos o repetidas tentativas para exasperarlo y siempre van acompañados de la desesperación que es la fuente de todos los desastres
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 30.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
 
 ---
 
@@ -155,6 +167,40 @@ Como categoría de lectura, permite estudiar la responsabilidad pública y la op
 
 **Contexto:** En el marco constitucional español de 1821, distingue la participación ciudadana del ejercicio individual de la soberanía.
 
+
+---
+
+
+
+> La gran fortuna de un nuevo gobierno es formarse prosélitos entre los que antes eran sus enemigos
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 14.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Mientras los ánimos están divididos, el gobierno está seguro
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 23.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> En la isla de Cuba nadie duda que para conservar su estado político sea el que fuere, es necesaria la unión, y nada la interrumpe más que esas asociaciones
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 25.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> En la situación crítica en que está la isla de Cuba, no se puede hacer nada bueno sin unión, y aun es mayor error creer que se conseguirá esta cordialidad reuniéndose cada partido en secreto
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 26.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> En ningún país de América están enlazadas las familias y los intereses, y estos en ninguna parte son más conocidos
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 28.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
 
 ---
 

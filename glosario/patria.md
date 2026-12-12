@@ -38,6 +38,30 @@ permalink: /glosario/patria.html
 
 **Contexto:** Subordina sus afectos personales al interés de Cuba en una controversia entre discípulos.
 
+> La venta se hace siempre por empleos por dinero, por cosa que lo valga; pues nadie es tan simple que pida una cantidad por ser patriota
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 3.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Un especulador viene por su paga; pídala en efectivo como un mercenario, désele, y vaya en paz
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 7.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Yo jamás he creído en el patriotismo de ningún pícaro
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 8.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Muchos aspiran a este título de patriotas entre la gente incauta, e ignorante, para hacerse temer aún de los que los conocen, y saben lo que valen
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 10.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
 
 ---
 
@@ -72,6 +96,18 @@ permalink: /glosario/patria.html
 **Fuente:** Félix Varela, *Carta a su hermana (30 de diciembre de 1842)*, en *Obras*, vol. III, Imagen Contemporánea, 2001, p. 268 (PDF p. 278).
 
 **Contexto:** Expresa su vínculo con Cuba pese a la imposibilidad de regresar.
+
+> La patria a nadie debe, todos sus hijos la deben sus servicios
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 6.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> En la isla de Cuba se necesita una unión mucho mayor que en otros pueblos para cualquier empresa política
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 24.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
 
 
 ---
@@ -154,6 +190,16 @@ Varela discute la doctrina que atribuye la soberanía a los reyes en lugar de lo
 
 **Contexto:** Reconoce la autonomía del juicio colectivo frente al prestigio individual; no formula aquí una teoría constitucional.
 
+
+---
+
+
+
+> No basta que un pueblo quiera estar quieto si otros más fuertes se empeñan en que no lo esté
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 18.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
 
 ---
 

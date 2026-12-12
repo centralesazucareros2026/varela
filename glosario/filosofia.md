@@ -127,6 +127,18 @@ permalink: /glosario/filosofia.html
 
 **Contexto:** Describe el método de enseñanza de la cátedra constitucional.
 
+> Los hombres de honor cuando mudan de opinión es por un convencimiento, y presentan las razones que les han obligado a hacerlo
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 15.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> El pueblo más sensato, el que más medita sobre sus intereses, tiene momentos desgraciados en que todo se olvida y parece que la sociedad retrograda al estado de barbarie
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 29.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
 
 ---
 
@@ -159,6 +171,18 @@ Varela distingue la ignorancia fingida de una pregunta sincera.
 **Fuente:** Félix Varela, *Demostración de la influencia de la ideología en la sociedad (1817)*, en *Obras*, vol. I, Imagen Contemporánea, 2001, p. 88 (PDF p. 149).
 
 **Contexto:** Relaciona la formación intelectual con la conducta moral.
+
+> (Algunos hombres) hacen como algunos médicos ignorantes que para ameritarse ponderan la gravedad del enfermo, aunque sea poco más de nada lo que tenga
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 11.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
+
+> Para la ignorancia afectada la mejor respuesta es el silencio
+
+**Fuente:** Félix Varela, *El Habanero*. En Daniel Motola-Pedroso, *30 pensamientos de Félix Varela: El Habanero. Volumen 1*, frase 19.
+
+**Descripción:** Análisis del Tomo 1, Volumen 1 de *El Habanero*. [Disponible en Amazon](https://www.amazon.com/30-Pensamientos-Felix-Varela-Habanero/dp/B0HTQWNP7R/).
 
 
 ---
@@ -221,6 +245,8 @@ Categoría de lectura para relacionar la crítica del error con el examen de las
 
 **Contexto:** Distingue el testimonio histórico de la aceptación obligatoria de doctrinas.
 
+
+---
 
 ---
 
