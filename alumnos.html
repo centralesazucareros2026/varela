@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Los alumnos de Félix Varela</title><style>
+    :root{
+      --azul:#183B56;
+      --crema:#F4EBDD;
+      --dorado:#B08D57;
+      --rojo:#7A2E2E;
+      --carbon:#292929;
+      --blanco:#FFFDF8;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family: Georgia, "Times New Roman", serif;
+      color:var(--carbon);
+      background:var(--crema);
+      line-height:1.7;
+    }
+    header{
+      background:var(--azul);
+      color:var(--blanco);
+      border-bottom:5px solid var(--dorado);
+      position:sticky;top:0;z-index:10;
+    }
+    .nav{
+      max-width:1150px;margin:auto;padding:16px 22px;
+      display:flex;align-items:center;justify-content:space-between;gap:20px;
+    }
+    .brand{font-size:1.25rem;font-weight:bold;letter-spacing:.5px}
+    nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+    nav a{
+      color:white;text-decoration:none;padding:7px 10px;border-radius:4px;
+      font-family:Arial,sans-serif;font-size:.9rem;
+    }
+    nav a:hover{background:rgba(255,255,255,.12)}
+    .hero{
+      min-height:72vh;display:grid;place-items:center;text-align:center;
+      padding:90px 22px;
+      background:linear-gradient(rgba(24,59,86,.90),rgba(24,59,86,.90)),
+                 radial-gradient(circle at center,#b08d57 0,#183b56 65%);
+      color:white;
+    }
+    .hero-inner{max-width:850px}
+    .eyebrow{
+      color:#e2c995;text-transform:uppercase;letter-spacing:3px;
+      font-family:Arial,sans-serif;font-size:.8rem;margin-bottom:18px;
+    }
+    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.05;margin-bottom:20px}
+    .hero p{font-size:1.25rem;max-width:700px;margin:auto}
+    .ornament{color:#e2c995;font-size:2rem;margin:25px 0}
+    section{max-width:1150px;margin:auto;padding:80px 22px}
+    section:nth-of-type(even){background:rgba(255,253,248,.45)}
+    .section-title{text-align:center;margin-bottom:42px}
+    .section-title h2{color:var(--azul);font-size:2.2rem;margin-bottom:8px}
+    .section-title p{font-family:Arial,sans-serif;color:#666}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+    .card{
+      background:var(--blanco);padding:28px;border-top:4px solid var(--dorado);
+      box-shadow:0 5px 18px rgba(0,0,0,.07);border-radius:3px;
+    }
+    .card h3{color:var(--azul);margin-bottom:12px;font-size:1.35rem}
+    .card p{margin-bottom:14px}
+    .card a,.feature a{color:var(--rojo);font-weight:bold;text-decoration:none}
+    .feature{
+      background:var(--azul);color:white;padding:45px;border-left:7px solid var(--dorado);
+      max-width:900px;margin:auto;
+    }
+    .feature h2{font-size:2.2rem;color:#f1d59f;margin-bottom:15px}
+    .feature p{margin-bottom:15px}
+    .badge{
+      display:inline-block;background:var(--dorado);color:white;padding:6px 12px;
+      font-family:Arial,sans-serif;font-size:.75rem;text-transform:uppercase;
+      letter-spacing:1px;margin-bottom:18px;
+    }
+    footer{
+      background:#122d41;color:#ddd;text-align:center;padding:35px 20px;
+      font-family:Arial,sans-serif;font-size:.85rem;
+    }
+    @media(max-width:800px){
+      .nav{flex-direction:column;align-items:flex-start}
+      nav{justify-content:flex-start}
+      .hero{min-height:65vh;padding:70px 20px}
+    }
+  
+    .books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:start}
+    .books-intro{padding:24px;background:var(--blanco);border-top:4px solid var(--dorado)}
+    .books-intro h3{color:var(--azul);font-size:1.55rem;margin-bottom:14px}
+    .books-intro p{margin-bottom:14px}
+    .book-item{text-align:center;min-width:0}
+    .book-item img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;box-shadow:0 5px 15px #0002}
+    .amazon-button{display:block;margin-top:14px;background:#FFD814;border:1px solid #FCD200;border-radius:24px;padding:10px 12px;color:#111;text-decoration:none;font:600 15px Arial,sans-serif;text-align:center}
+    .amazon-button:hover{background:#F7CA00}
+    @media(max-width:650px){.books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.books-intro{grid-column:1/-1}}
+  
+    body, p, li, nav a, footer, .eyebrow, .badge, .amazon-button {font-size:18pt;}
+
+.registro{max-width:1000px;margin:auto;padding:40px 22px}.registro .card{margin:24px 0}.registro h2{color:var(--azul);font-size:2.2rem;margin-bottom:16px}.registro h3{margin-top:20px}.registro ul{padding-left:1.5em;margin-bottom:18px}.registro .nombre{font-weight:bold}.cabecera{background:var(--azul);color:var(--blanco);text-align:center;padding:45px 20px;border-bottom:5px solid var(--dorado)}.cabecera h1{font-size:clamp(2rem,5vw,3.5rem)}.volver{color:var(--rojo);font-weight:bold}.registro p{margin-bottom:14px} </style></head><body><div class="cabecera"><h1>Los alumnos de Félix Varela</h1><p>Registro histórico y biográfico</p></div><main class="registro"><p><a class="volver" href="index.html">← Volver a la página principal</a></p><p>Registro cronológico preliminar · 1812–1821</p>
+<p>Ordenado por el primer año documentado. Los exámenes se conservan como registros independientes; un alumno puede aparecer más de una vez. Las variantes no se resuelven sin cotejo de los originales.</p>
+<article class="card"><h2>1812</h2>
+<p>Nicolás Manuel de Escobedo — único defensor del elenco del curso 1811–1812. Obtuvo una cátedra universitaria al año siguiente, con 17 años. Torres-Cuevas (2015), pp. 126–138 (sección Tanteos, búsquedas y ruptura) y 271.</p>
+</article>
+<article class="card"><h2>1813</h2>
+<p>Examen sobre la corrección del entendimiento.</p>
+<p class="nombre">Francisco García</p>
+<p class="nombre">Emilio Doval</p>
+<p>Fuente: Obras, III, p. 295, entrada 7.</p>
+</article>
+<article class="card"><h2>1814</h2>
+<h3>Metafísica y moral</h3>
+<p class="nombre">Francisco García (también en 1813)</p>
+<p class="nombre">Juan de Ortega</p>
+<p class="nombre">Joaquín Suárez</p>
+<p class="nombre">Antonio M. Escovedo</p>
+<p>Fuente: Obras, III, p. 295, entrada 9.</p>
+<h3>Doctrinas físicas</h3>
+<h3>Examen 1</h3><ul><li>José María Campos</li><li>Juan Bautista Ponce</li><li>José María Collazo</li><li>Francisco Barroso</li><li>Pablo Velarde</li></ul>
+<h3>Examen 2</h3><ul><li>Juan Soler</li><li>Jacobo Gavilán</li><li>Rafael Díaz</li><li>Pedro de Hará</li><li>Ángel Cowley</li></ul>
+<h3>Examen 3</h3><ul><li>Francisco García</li><li>Antonio María de Escobedo</li><li>Agustín Encinoso de Abreu</li><li>Justo González Carvajal</li><li>Joaquín Santos Suárez</li></ul>
+<h3>Examen 4</h3><ul><li>Vicente Adot</li><li>Zeferino de los Reyes</li><li>Juan Sobrado</li><li>Francisco Gastelumendi</li><li>Mariano Chaple</li></ul>
+<p>Fuente: Rodríguez (1878), pp. 444–445; Torres-Cuevas (2015), p. 390.</p>
+<p>Torres-Cuevas registra Pablo Ullarde, Pablo de Hara, Ángel Conley, Joaquín Encinoso de Abréu, Justo González Carbajal y Ceferino de los Reyes. Se mantienen sin resolver las diferencias con Rodríguez. Joaquín Suárez y Joaquín Santos Suárez se consideran una coincidencia provisional.</p>
+</article>
+<article class="card"><h2>1816</h2>
+<p>Elenco de lógica, metafísica y moral. Exámenes del 16 al 19 de julio.</p>
+<h3>Examen 1</h3><ul><li>Miguel André</li><li>Desiderio Solís</li><li>Ignacio Peñalver, marqués de Arcos</li><li>Manuel Castellanos</li><li>Félix de Hita</li></ul>
+<h3>Examen 2</h3><ul><li>Carlos Matanza</li><li>José María Llanos</li><li>Manuel González del Valle</li><li>Gabriel Valdés y Peñalver</li><li>Juan Cascales</li></ul>
+<h3>Examen 3</h3><ul><li>José María Casal</li><li>Gregorio Aguiar</li><li>José María Morales</li><li>Francisco Palacios</li><li>Silvestre Alfonso</li></ul>
+<h3>Examen 4</h3><ul><li>Diego Jiménez</li><li>Basilio Lasaga</li><li>José María Beltrán</li><li>Francisco Ruiz</li><li>José González Carbajal</li></ul>
+<p>Fuente: Obras, I (2001), p. 66; Rodríguez (1878), p. 445; Torres-Cuevas (2015), p. 391.</p>
+<p>Rodríguez registra Andrés Solís y Carlos Matanzas en lugar de Miguel André y Carlos Matanza. Torres-Cuevas repite Juan Cascales en los dos primeros exámenes, donde Obras I registra Félix de Hita en el primero. Se adopta Obras I como base, sin dar por resueltas las discrepancias.</p>
+<p>Francisco Ruiz — continuó la enseñanza de Varela en San Carlos y Carraguao; falleció en 1858 (Torres-Cuevas, p. 271).</p>
+</article>
+<article class="card"><h2>1819</h2>
+<p>Cayetano Sanfeliú — discípulo y amanuense de Varela; impulsó la publicación de Miscelánea filosófica (Torres-Cuevas, sección Miscelánea filosófica, p. 162 y ss.). Año de publicación, no de matrícula.</p>
+</article>
+<article class="card"><h2>1820–1821</h2>
+<p>José Antonio Saco; Nicolás Manuel de Escobedo (ya registrado en 1812); Prudencio Hechavarría (Hechevarría en Torres-Cuevas). Discípulos que concurrieron a la oposición de la Cátedra de Constitución. No equivale a constancia de matrícula en esa cátedra. Guardia (1892), p. 412; Torres-Cuevas, sección La Cátedra de la Libertad.</p>
+<p>La cátedra se inauguró el 18 de enero de 1821 con 193 inscritos; todavía no disponemos de su nómina.</p>
+</article>
+<article class="card"><h2>Sin año académico precisado</h2>
+<p>Francisco Lamadrid — identificado como alumno por Torres-Cuevas, tercera parte, capítulo I, sección Organizaciones y grupos políticos.</p>
+<p>José de la Luz y Caballero — identificado como discípulo en Obras, I, nota al lector, p. V. Falta precisar el curso.</p>
+<p>Nota: las fechas biográficas y las identidades de los alumnos menos conocidos requieren investigación individual. No se ha establecido una cifra definitiva de personas únicas.</p>
+</article><p><a class="volver" href="index.html">← Volver a la página principal</a></p></main><footer>© 2026 — Padre Félix Varela y Morales · Archivo, estudio y difusión de su legado</footer></body></html>
