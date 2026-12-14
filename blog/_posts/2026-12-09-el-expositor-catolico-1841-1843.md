@@ -1,13 +1,13 @@
 ---
-title: "Libros únicos sobre Félix Varela: El Expositor Católico (1841–1843)"
-description: "Descubre el legado religioso e intelectual de Félix Varela en El Expositor Católico (1841–1843)."
+title: "Libros únicos sobre Padre Félix Varela: El Expositor Católico (1841–1843)"
+description: "Descubre el legado religioso e intelectual de Padre Félix Varela en El Expositor Católico (1841–1843)."
 categories: ["Libros"]
 youtube_id: ""
 image: ""
 image_alt: "El Expositor Católico (1841–1843)"
 ---
 
-Este primer volumen recupera una importante etapa de la labor periodística, religiosa e intelectual de Félix Varela en Estados Unidos. Sus páginas acercan al lector a su pensamiento cristiano, sus preocupaciones sociales y su compromiso con la formación moral del individuo.
+Este primer volumen recupera una importante etapa de la labor periodística, religiosa e intelectual de Padre Félix Varela en Estados Unidos. Sus páginas acercan al lector a su pensamiento cristiano, sus preocupaciones sociales y su compromiso con la formación moral del individuo.
 
 La edición facsimilar permite consultar esta publicación histórica y descubrir una faceta menos conocida del sacerdote cubano: su actividad como divulgador del pensamiento católico.
 

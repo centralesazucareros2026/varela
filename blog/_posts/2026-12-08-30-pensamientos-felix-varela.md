@@ -1,15 +1,15 @@
 ---
-title: "Félix Varela: 30 pensamientos que siguen vigentes dos siglos después"
-description: "Descubre treinta pensamientos de Félix Varela en El Habanero, acompañados de análisis y consejos prácticos."
+title: "Padre Félix Varela: 30 pensamientos que siguen vigentes dos siglos después"
+description: "Descubre treinta pensamientos de Padre Félix Varela en El Habanero, acompañados de análisis y consejos prácticos."
 categories: ["Pensamiento político"]
 youtube_id: ""
 image: ""
-image_alt: "30 Pensamientos de Félix Varela en El Habanero"
+image_alt: "30 Pensamientos de Padre Félix Varela en El Habanero"
 ---
 
-¿Qué podemos aprender hoy del pensamiento de Félix Varela? Sus reflexiones sobre la honestidad, el patriotismo, la ambición y la responsabilidad ciudadana merecen ser redescubiertas.
+¿Qué podemos aprender hoy del pensamiento de Padre Félix Varela? Sus reflexiones sobre la honestidad, el patriotismo, la ambición y la responsabilidad ciudadana merecen ser redescubiertas.
 
-Pedroso Publishing Company LLC presenta *30 Pensamientos de Félix Varela en El Habanero*, una obra de Daniel Motola-Pedroso que acerca al lector al legado intelectual del pensador cubano.
+Pedroso Publishing Company LLC presenta *30 Pensamientos de Padre Félix Varela en El Habanero*, una obra de Daniel Motola-Pedroso que acerca al lector al legado intelectual del pensador cubano.
 
 El libro reúne treinta pensamientos extraídos del primer volumen de *El Habanero*, acompañados de cinco párrafos de análisis por cada frase y consejos para su aplicación práctica.
 
